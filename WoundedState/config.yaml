@@ -1,0 +1,45 @@
+# Множитель скорости передвижения в раненом состоянии (например, 0.33 для замедления в 3 раза)
+speedMultiplier: 0.33
+
+# Скорость потери здоровья в секунду (в процентах от максимального здоровья)
+healthLossRate: 5.0
+
+# Дополнительный урон, ускоряющий потерю здоровья (множитель входящего урона при нахождении в раненом состоянии)
+damageMultiplierWhileDowned: 1.5
+
+# Типы медикаментов для спасения (ID предметов)
+# 15: Medkit, 393: Medkit, 394: Medkit, 395: Medkit, 403: Medkit, 404: Medkit, 1129: Medkit, 1130: Medkit
+# 95: Bandage, 96: Bandage, 387: Bandage, 388: Bandage, 389: Bandage, 390: Bandage, 391: Bandage, 392: Bandage
+medicalItemIds:
+  - 15
+  - 393
+  - 394
+  - 395
+  - 403
+  - 404
+  - 1129
+  - 1130
+  - 95
+  - 96
+  - 387
+  - 388
+  - 389
+  - 390
+  - 391
+  - 392
+
+# Визуальные эффекты
+bloodEffectId: 122 # PUNCH effect ID (или другой подходящий)
+bloodTrailIntervalSeconds: 2.0
+
+# Звуковые эффекты (Effect ID или AudioClip name, если применимо через EffectManager)
+# В Unturned звуки часто привязаны к эффектам.
+downedSoundEffectId: 122
+revivedSoundEffectId: 122
+downedAmbientSoundEffectId: 122 # Периодический звук стона или подобного
+
+# Шанс самостоятельного подъема (0.05 = 5%)
+selfReviveChance: 0.05
+
+# Интервал проверки шанса на самостоятельный подъем в секундах
+selfReviveCheckIntervalSeconds: 10.0

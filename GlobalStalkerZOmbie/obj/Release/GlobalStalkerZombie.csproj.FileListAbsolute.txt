@@ -1,0 +1,10 @@
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\bin\Release\GlobalStalkerZombie.deps.json
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\bin\Release\GlobalStalkerZombie.dll
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\bin\Release\GlobalStalkerZombie.pdb
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.csproj.AssemblyReference.cache
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.AssemblyInfoInputs.cache
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.AssemblyInfo.cs
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.csproj.CoreCompileInputs.cache
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.dll
+c:\Users\danil\Documents\unturned\WindSurf\GlobalStalkerZOmbie\obj\Release\GlobalStalkerZombie.pdb

@@ -1,0 +1,8 @@
+name: TreasureHunter
+version: 1.0.0
+loadAfter:
+  - OpenMod.Unturned
+entryPoint: TreasureHunter.TreasureHunterPlugin
+pluginDependencies: []
+author: TraeAI
+description: Players can dig for hidden treasures using a paddle.

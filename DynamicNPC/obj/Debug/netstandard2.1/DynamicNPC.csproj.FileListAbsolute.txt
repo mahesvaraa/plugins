@@ -1,0 +1,5 @@
+C:\Users\danil\Documents\unturned\WindSurf\DynamicNPC\obj\Debug\netstandard2.1\DynamicNPC.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\DynamicNPC\obj\Debug\netstandard2.1\DynamicNPC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\DynamicNPC\obj\Debug\netstandard2.1\DynamicNPC.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\DynamicNPC\obj\Debug\netstandard2.1\DynamicNPC.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\DynamicNPC\obj\Debug\netstandard2.1\DynamicNPC.csproj.CoreCompileInputs.cache

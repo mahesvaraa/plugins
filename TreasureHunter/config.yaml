@@ -1,0 +1,30 @@
+TreasureCount: 100
+DiggingItemId: 1033 # Paddle
+DiggingHitsRequired: 5
+MinDistanceEffectId: 128 # Near (10m)
+DirectHitEffectId: 12 # Direct hit (3m)
+ChestBarricadeId: 367 # Treasure chest
+NearDistance: 15.0
+DirectDistance: 4.0
+
+Spawn:
+  MinX: -2000
+  MaxX: 2000
+  MinZ: -2000
+  MaxZ: 2000
+  RaycastHeight: 500
+  MaxSpawnAttempts: 50
+
+LootTable:
+  - ItemId: 17
+    Chance: 0.5
+    MinAmount: 1
+    MaxAmount: 3
+  - ItemId: 363
+    Chance: 0.2
+    MinAmount: 1
+    MaxAmount: 1
+  - ItemId: 1050
+    Chance: 0.1
+    MinAmount: 1
+    MaxAmount: 1

@@ -1,0 +1,53 @@
+# ShopSystem Translations (EN)
+
+common:
+  player_only: "This command is only available for players."
+  not_found: "Not found: {0}"
+  insufficient_funds: "Insufficient funds! Need: {0}, you have: {1}"
+  invalid_id: "Invalid ID provided."
+  invalid_amount: "Invalid amount provided."
+
+economy:
+  balance: "Your balance: {0}{1}"
+  paid: "You paid {0}{1} to {2}."
+  received: "You received {0}{1} from {2}."
+
+stats:
+  stats_header: "--- Stats for {0} ---"
+  kills: "Kills: {0}"
+  deaths: "Deaths: {0}"
+  kdr: "K/D Ratio: {0}"
+  zombie_kills: "Zombie Kills: {0}"
+  points: "Points: {0}"
+  playtime: "Playtime: {0} minutes"
+
+shop:
+  bought: "You bought {0} for {1}{2}."
+  sold: "You sold {0} for {1}{2}."
+  vehicle_bought: "You bought vehicle {0} for {1}{2}."
+  item_not_in_shop: "This item is not in the shop."
+  no_items_to_sell: "No items to sell found."
+  cost_item: "Item {0} costs {1}{3} to buy and {2}{3} to sell."
+  cost_vehicle: "Vehicle {0} costs {1}{2} to buy."
+
+vault_sell:
+  opened: "Put items to sell in the vault and close it."
+  sold_all: "You sold items for {0}{1}."
+  no_items: "No valid items to sell found."
+
+hitman:
+  bounty_set: "Bounty for {0} set to {1}{2}."
+  bounty_claimed: "{0} claimed {1}{2} bounty for killing {3}!"
+  current_bounty: "Current bounty on your head: {0}{1}"
+
+ranks:
+  current_rank: "{0}, your current rank: {1} ({2} points)"
+  next_rank: "Next rank: {0} (need {1} more points)"
+  max_rank: "You have reached the maximum rank!"
+cost:
+  no_item: "You are not holding any item!"
+  not_in_shop: "{0} is not available in the shop."
+  prices: "{0} prices - Buy: {1}{3}, Sell: {2}{3}"
+  buy_only: "{0} price - Buy: {1}{2}"
+  sell_only: "{0} price - Sell: {1}{2}"
+  not_for_sale: "{0} is in the shop but not for sale or purchase."

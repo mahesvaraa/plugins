@@ -1,0 +1,6 @@
+zone:
+  invalid_id: "Неверный ID эффекта."
+  invalid_radius: "Неверный радиус."
+  not_found: "Эффект с ID {Id} не найден."
+  success: "Зона создана с радиусом {Radius}!"
+  player_only: "Эта команда только для игроков."

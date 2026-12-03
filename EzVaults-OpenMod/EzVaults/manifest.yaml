@@ -1,0 +1,24 @@
+name: EzVaults
+author: OpenMod Conversion
+description: Virtual storage system for Unturned - converted from RocketMod to OpenMod
+version: 1.0.0
+assembly_path: EzVaults.dll
+dependencies:
+  - OpenMod.Unturned
+  - OpenMod.Core
+permissions:
+  - id: ezvaults.vault
+    description: Allows access to vault command
+    default: true
+  - id: ezvaults.vaults
+    description: Allows access to vaults command
+    default: true
+  - id: ezvaults.addvault
+    description: Allows access to addvault command
+    default: op
+  - id: vault.small
+    description: Access to small vault
+    default: true
+  - id: vault.large
+    description: Access to large vault
+    default: true

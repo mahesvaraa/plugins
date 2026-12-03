@@ -1,0 +1,6 @@
+purchase_zones:
+  enter_zone: "You have entered the purchase zone: {0}. Press [J] or type /buy to purchase {1} for {2} XP."
+  exit_zone: "You have left the purchase zone: {0}."
+  not_in_zone: "You are not in any purchase zone!"
+  insufficient_funds: "You do not have enough {0} to buy this item! Cost: {1}"
+  success: "Successfully purchased {0} for {1} {2}!"

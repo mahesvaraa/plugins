@@ -1,0 +1,7 @@
+id: GrapplingRod
+name: GrapplingRod
+main: GrapplingRod.GrapplingRodPlugin
+version: 1.0.0
+author: Danil
+description: Grappling hook functionality for fishing rods
+website: https://github.com/danil/GrapplingRod

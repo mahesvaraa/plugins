@@ -1,0 +1,45 @@
+# Настройки плагина VendingMachineShop
+vending:
+  # Автоматически спавнить скрытые генераторы под автоматами, если они не запитаны
+  autoPowerMachines: true
+  # Смещение генератора по высоте Y относительно торгового автомата (отрицательное значение прячет под пол/землю)
+  generatorYOffset: -1.2
+  # Автоматически находить новые автоматы на карте и регистрировать их в конфиг при старте
+  autoDiscoverMachines: true
+
+# Шаблон предметов по умолчанию для впервые найденных на карте автоматов
+defaultTemplateItems:
+  - itemId: 13      # Canned Beans
+    amount: 1
+    costExp: 15
+  - itemId: 77      # Canned Tomato Soup
+    amount: 1
+    costExp: 20
+  - itemId: 79      # Canned Tuna
+    amount: 1
+    costExp: 25
+  - itemId: 80      # Canned Cola
+    amount: 1
+    costExp: 10
+  - itemId: 14      # Bottled Water
+    amount: 1
+    costExp: 15
+  - itemId: 95      # Bandage
+    amount: 1
+    costExp: 30
+  - itemId: 96      # Splint
+    amount: 1
+    costExp: 40
+  - itemId: 98      # Adrenaline
+    amount: 1
+    costExp: 50
+
+# Список конкретных автоматов на карте.
+# Плагин автоматически найдет все автоматы на карте при старте и сохранит их сюда с их координатами.
+# После этого вы можете индивидуально менять размер (storageWidth / storageHeight) и список товаров (items) для каждого автомата!
+machines: []
+
+messages:
+  purchaseSuccess: "Вы приобрели <color=yellow>{0}</color> за <color=green>{1} XP</color>!"
+  notEnoughExp: "<color=red>Недостаточно опыта!</color> Нужно: {0} XP, у вас: {1} XP."
+  cannotStoreInVending: "<color=red>Нельзя класть предметы в торговый автомат!</color>"

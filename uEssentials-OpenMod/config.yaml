@@ -1,0 +1,179 @@
+Locale: "en"
+PrivateMessage:
+  EnableSpy: false
+  FormatFrom: "(From {0}): {1}"
+  FormatTo: "(To {0}): {1}"
+  FormatSpy: "<gray>Spy: {0} -> {1}: {2}"
+  ConsoleDisplayName: "*console*"
+OldFormatMessages: false
+UnfreezeOnDeath: true
+UnfreezeOnQuit: true
+EnableTextCommands: true
+EnableDeathMessages: true
+EnableJoinLeaveMessage: true
+ShowPermissionOnErrorMessage: true
+SaveCommandCooldowns: false
+Allow_Structures_Buildings: true
+Allow_Barricades_Buildings: true
+ServerFrameRate: -1
+BackDelay: 10
+ItemSpawnLimit: 10
+AmmoCommandSpawnLimit: 10
+CloseDoor:
+  Enabled: false
+  Delay: 5
+AntiSpam:
+  Enabled: true
+  Interval: 3
+Home:
+  TeleportDelay: 5
+  CancelTeleportWhenMove: true
+Warp:
+  TeleportDelay: 5
+  CancelTeleportWhenMove: false
+  PerWarpPermission: true
+VehicleFeatures:
+  Enabled: true
+  AutoRefuel: true
+  AutoRepair: true
+  RefuelPercentage: 20
+  RepairPercentage: 70
+ItemFeatures:
+  Enabled: true
+  AutoReload: true
+  SendAutoReloadMessage: true
+  SendAutoRepairMessage: true
+  AutoRepair: true
+  ReloadPercentage: 80
+  RepairPercentage: 80
+BuildingRestrictions:
+  SendBarricadeDeniedMessage: true
+  SendStructureDeniedMessage: true
+Polls:
+  EnablePollRunningMessage: true
+  PollRunningMessageCooldown: 20
+Kit:
+  ShowCost: true
+  ShowCostIfZero: false
+  CostFormat: "{0}({1}{2})"
+  GlobalCooldown: 0
+  ResetGlobalCooldownWhenDie: false
+Tpa:
+  CancelTeleportWhenMove: true
+  ExpireDelay: 10
+  TeleportDelay: 5
+SpawnProtection:
+  Enabled: true
+  Duration: 5
+ReservedSlots:
+  Enabled: true
+  Count: 2
+  Permission: "uessentials.reservedslots"
+DayNightCycle:
+  Enabled: false
+  DayRatio: 0.9
+  CycleLength: 3600
+AutoShutdown:
+  Enabled: false
+  ShutdownTime: 86400
+  WarningTimes: [3600, 1800, 600, 300, 60, 10]
+Admin:
+  OverrideAccess: true
+  Vision: true
+  AccessPermission: "uessentials.admin.access"
+  VisionPermission: "uessentials.admin.vision"
+Wild:
+  ClearInventory: true
+  MaxAttempts: 10
+
+Hints:
+  Enabled: true
+  FontSize: 20
+  Duration: 3.0
+
+GradualRecovery:
+  Enabled: false
+  HealthPercentPerSecond: 5.0
+  FoodPercentPerSecond: 5.0
+  WaterPercentPerSecond: 5.0
+  VirusPercentPerSecond: 5.0
+
+InventorySize:
+  Enabled: false
+  PermissionBasedSizes:
+    - Permission: "uessentials.inventory.vip"
+      BackpackWidth: 10
+      BackpackHeight: 10
+
+Economy:
+  UseAviEconomy: false
+  XpCurrency: "Xp"
+  UconomyCurrency: "$"
+AutoAnnouncer:
+  Interval: 10
+  Enabled: true
+  Messages:
+    - Text: "Welcome to our server!"
+      Icon: "https://avatars.githubusercontent.com/u/16111599?s=200&v=4.png"
+    - Text: "Use /help to see available commands."
+      Icon: "https://avatars.githubusercontent.com/u/16111599?s=200&v=4.png"
+Vault:
+  VaultWidth: 5
+  VaultHeight: 5
+  MaxVaultsPerPlayer: 1
+  EnableVStore: true
+  MaxStoredVehicles: 3
+  PermissionBasedSizes:
+    - Permission: "uessentials.vault.size.vip"
+      Width: 8
+      Height: 8
+Base:
+  InfoRadius: 30
+  RepairRadius: 15
+  RepairItemId: 69
+Audit:
+  Enabled: true
+  MaxHistoryEntries: 100
+Airdrop:
+  UseCustomLoot: false
+  CustomLoot: []
+Messages:
+  WelcomeMessage:
+    Text: "Welcome to the server, {player}!"
+    Icon: "https://example.com/welcome.png"
+  LeaveMessage:
+    Text: "{player} has left the server."
+    Icon: "https://example.com/leave.png"
+  DeathMessage:
+    Text: "{player} has died."
+    Icon: "https://example.com/death.png"
+AutoCommands:
+  Enabled: false
+  Commands:
+    - Timer: 120
+      RunOnce: false
+      Commands: 
+        - "say \"Be sure to drink your Ovaltine!\" 0 255 255"
+        - "item * glue"
+    - Timer: 900
+      RunOnce: false
+      Commands:
+        - "clear v"
+        - "respawnvehicles"
+TextCommands:
+  Commands: []
+WebResources:
+  Enabled: false
+  KitConfigName: "Kits"
+  WarpConfigName: "Warps"
+  HomeConfigName: "Homes"
+  URLs:
+    Config: "http://example.com/config.json"
+    Kits: "http://example.com/kits.json"
+GiveItemBlacklist: []
+VehicleBlacklist: []
+EnabledSystems:
+  - "kits"
+  - "warps"
+CommandsToOverride: []
+DisabledCommands: []

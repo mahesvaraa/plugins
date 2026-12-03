@@ -1,0 +1,51 @@
+﻿using Cysharp.Threading.Tasks;
+using Rocket.API;
+using RocketExtensions.Models;
+using RocketExtensions.Plugins;
+using SherbetVaults.Models.Utility;
+using UnityEngine;
+
+namespace SherbetVaults.Commands
+{
+    [CommandName("SpyVault")]
+    [CommandInfo("Opens another player's vault", Syntax: "[Target Player] [Vault ID]")]
+    [AllowedCaller(AllowedCaller.Player)]
+    public class SpyVaultCommand : RocketCommand
+    {
+        public override async UniTask Execute(CommandContext context)
+        {
+            var playerHandle = context.Arguments.Get<string>(0, paramName: "Target Player");
+
+            var (playerID, _) = await OfflinePlayerUtility.GetPlayer(playerHandle, false);
+
+            if (playerID == 0)
+            {
+                await context.ReplyAsync($"Usage: /{Name} {Syntax}", Color.cyan);
+                return;
+            }
+
+            var targetVault = context.Arguments.Get(1, Plugin.Config.DefaultVault, paramName: "VaultID");
+
+            var vaultConfig = Plugin.VaultSelector.GetVaultConfig(targetVault);
+
+            if (vaultConfig == null)
+            {
+                await context.ReplyKeyAsync("Vault_Fail_NotFound", targetVault);
+                return;
+            }
+
+            var vault = await Plugin.VaultManager.GetVault(playerID, targetVault);
+
+            if (vault == null)
+            {
+                await context.ReplyKeyAsync("Vault_Fail_CannotLoad", targetVault);
+                return;
+            }
+
+            await vault.OpenForPlayerAsync(context.LDMPlayer);
+        }
+
+        private new SherbetVaultsPlugin Plugin =>
+            base.Plugin as SherbetVaultsPlugin;
+    }
+}

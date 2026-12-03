@@ -1,0 +1,5 @@
+id: RoadGps3D
+name: RoadGps3D
+version: 1.0.0
+description: 3D GPS navigation along roads for single player with running wave effect and A* pathfinding.
+author: Danil

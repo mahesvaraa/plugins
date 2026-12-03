@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\bin\Debug\netstandard2.1\JumpingZombies.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\bin\Debug\netstandard2.1\JumpingZombies.dll
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\bin\Debug\netstandard2.1\JumpingZombies.pdb
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.dll
+C:\Users\danil\Documents\unturned\WindSurf\JumpingZombies\obj\Debug\netstandard2.1\JumpingZombies.pdb

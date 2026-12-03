@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AnimalControl</AssemblyName>
+    <RootNamespace>AnimalControl</RootNamespace>
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenMod.API" Version="3.8.10" />
+    <PackageReference Include="OpenMod.Core" Version="3.8.10" />
+    <PackageReference Include="OpenMod.Unturned" Version="3.8.10" />
+    <PackageReference Include="OpenMod.UnityEngine" Version="3.8.10" />
+    <PackageReference Include="OpenMod.Unturned.Redist" Version="3.23.12.3">
+      <IncludeAssets>compile</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="openmod.plugin.yaml" LogicalName="AnimalControl.openmod.plugin.yaml" />
+    <EmbeddedResource Include="config.yaml" LogicalName="AnimalControl.config.yaml" />
+  </ItemGroup>
+
+</Project>

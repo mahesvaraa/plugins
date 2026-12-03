@@ -1,0 +1,9 @@
+boss:
+  prefix: "<color=red>[MegaBoss]</color> "
+  became_boss: "{boss:prefix}Игрок <color=yellow>{Name}</color> стал Мега-Боссом! У него {Health} HP!"
+  boss_defeated: "{boss:prefix}Мега-Босс <color=yellow>{Name}</color> был повержен!"
+  boss_stopped: "{boss:prefix}Ивент Мега-Босса был остановлен администратором."
+  not_active: "{boss:prefix}В данный момент Мега-Босс не активен."
+  already_active: "{boss:prefix}Мега-Босс уже активен! Текущий босс: {Name} ({Health}/{MaxHealth} HP)."
+  status: "{boss:prefix}Босс: {Name} | HP: {Health}/{MaxHealth}"
+  player_not_found: "{boss:prefix}Игрок не найден."

@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\bin\Debug\netstandard2.1\GrapplingRod.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\bin\Debug\netstandard2.1\GrapplingRod.dll
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\bin\Debug\netstandard2.1\GrapplingRod.pdb
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.dll
+C:\Users\danil\Documents\unturned\WindSurf\GrapplingRod\GrapplingRod\obj\Debug\netstandard2.1\GrapplingRod.pdb

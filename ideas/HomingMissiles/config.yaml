@@ -1,0 +1,40 @@
+# ID оружия (519 - RPG Launcher)
+LauncherItemId: 519
+
+# Мгновенно подрывать и уничтожать оригинальный ванильный снаряд на старте
+ExplodeOriginalOnLaunch: true
+
+# Параметры полета ракеты
+FlightSpeed: 42.0
+TurnRate: 4.2
+LifeTime: 15.0
+MaxTargetRange: 150.0
+
+# Режим выбора цели: Hybrid (захват если был, иначе ближайшая), AutoNearest, LockOnOnly
+TargetMode: "Hybrid"
+
+# Система обхода препятствий (3D Raycast Whiskers)
+EnableObstacleAvoidance: true
+SensorDistance: 16.0
+WhiskerAngle: 35.0
+AvoidanceWeight: 2.5
+
+# Визуализация полета через эффекты (шлейф/трассер)
+TrailEffectId: 122
+TrailInterval: 0.05
+TrailVisibleDistance: 256.0
+
+# Характеристики взрыва
+ExplosionEffectId: 34
+ExplosionRadius: 10.0
+PlayerDamage: 200.0
+ZombieDamage: 500.0
+VehicleDamage: 1200.0
+BarricadeDamage: 1500.0
+StructureDamage: 1500.0
+
+# Система захвата цели через прицел (ПКМ)
+EnableLockOn: true
+LockOnTime: 1.0
+LockRetentionTime: 6.0
+LockOnMaxDistance: 200.0

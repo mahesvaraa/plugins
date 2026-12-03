@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\bin\Debug\netstandard2.1\OriginalArenaZone.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\bin\Debug\netstandard2.1\OriginalArenaZone.dll
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\bin\Debug\netstandard2.1\OriginalArenaZone.pdb
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.dll
+C:\Users\danil\Documents\unturned\WindSurf\OriginalArenaZone\obj\Debug\netstandard2.1\OriginalArenaZone.pdb

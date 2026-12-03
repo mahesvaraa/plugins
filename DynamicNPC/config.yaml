@@ -1,0 +1,387 @@
+# Конфигурация динамических NPC
+# Перезагрузите плагин после изменений (/openmod reload DynamicNPC)
+
+# Настройки спавна и отладки
+groundOffset: -0.02
+spawnAttempts: 10
+spawnDelayMs: 200
+debugLogging: true
+
+# Настройки взаимодействия
+Interaction:
+  enableProximityHint: true
+  interactionDistance: 2.0
+  interactionKey: "F" # F, E, Q
+  interactionCooldown: 2.0
+
+Npcs:
+  - id: "builder_barricades"
+    playerName: "Продавец баррикад"
+    characterName: "Builder"
+    dialogueGuid: "9e3277da9557016dc052670a76a3625d"
+    position:
+      x: -290.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 5
+      hair: 2
+      beard: 0
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+      beardColor: "#2D2D2D"
+      isLeftHanded: false
+    clothing:
+      shirt: 232
+      pants: 2
+      hat: 240
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+    profile:
+      nameColor: "Pro" # Pro (Gold), Admin (Cyan), or HEX (e.g. #FF0000)
+      reputation: "Paragon" # Neutral, Paragon, Villain, Bandit, Gangster, Outlaw, Thug, Vigilante, Constable, Deputy, Sheriff
+      markerColor: "#FFD700" # Marker color on the map (Gold)
+      skillset: "None" # None, Firefighter, Police, etc.
+    pose: "SURRENDER" # ENPCPose: STAND, SIT, ASLEEP, CROUCH, PRONE, UNDER_ARREST, REST, SURRENDER
+    stance: "Stand" # EPlayerStance: Stand, Crouch, Prone, Sitting, etc.
+    zombiesIgnore: true
+    disableBlood: true
+
+  - id: "builder_structures"
+    playerName: "Продавец структур"
+    characterName: "Builder"
+    dialogueGuid: "a7360952797bd02b31b540bd7c9512ee"
+    position:
+      x: -292.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 2
+      hair: 5
+      beard: 1
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 405
+      pants: 406
+      hat: 240
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "builder_tools"
+    playerName: "Продавец инструментов"
+    characterName: "Builder"
+    dialogueGuid: "b81640435836d7c9cb327c0023bea56e"
+    position:
+      x: -294.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 1
+      hair: 1
+      beard: 2
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 232
+      pants: 2
+      hat: 240
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "civ_backpacks"
+    playerName: "Продавец рюкзаков"
+    characterName: "Civilian"
+    dialogueGuid: "4a24013832c3952e94c1a3fdf6332142"
+    position:
+      x: -296.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 3
+      hair: 3
+      beard: 0
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 181
+      pants: 207
+      hat: 0
+      backpack: 253
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "civ_hats"
+    playerName: "Продавец головных уборов"
+    characterName: "Civilian"
+    dialogueGuid: "8f39bb1e50ab5cafd1eb45f2fe68cb83"
+    position:
+      x: -298.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 4
+      hair: 4
+      beard: 1
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 421
+      pants: 422
+      hat: 424
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "civ_pants"
+    playerName: "Продавец штанов"
+    characterName: "Civilian"
+    dialogueGuid: "a0e496c620cafc956071e6f1d0388a22"
+    position:
+      x: -300.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 5
+      hair: 5
+      beard: 0
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 664
+      pants: 548
+      hat: 0
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "civ_shirts"
+    playerName: "Продавец футболок"
+    characterName: "Civilian"
+    dialogueGuid: "1cf8f04137c46e5d2d93d660e8749931"
+    position:
+      x: -302.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 6
+      hair: 6
+      beard: 2
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 1523
+      pants: 155
+      hat: 0
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "civ_vests"
+    playerName: "Продавец жилетов"
+    characterName: "Civilian"
+    dialogueGuid: "82e51cd7912db46d71fcf2004a064ced"
+    position:
+      x: -304.0
+      y: 100.0
+      z: -130.0
+    rotation: 0.0
+    appearance:
+      face: 7
+      hair: 7
+      beard: 0
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 161
+      pants: 162
+      hat: 0
+      backpack: 0
+      vest: 1168
+      mask: 0
+      glasses: 0
+
+  - id: "food_all"
+    playerName: "Продавец еды"
+    characterName: "Chef"
+    dialogueGuid: "581baa24680b626792be5d9e465ba7f6"
+    position:
+      x: -290.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 8
+      hair: 8
+      beard: 1
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 230
+      pants: 231
+      hat: 239
+      backpack: 0
+      vest: 0
+      mask: 0
+      glasses: 0
+
+  - id: "medical_all"
+    playerName: "Врач"
+    characterName: "Doctor"
+    dialogueGuid: "4ecc5601bd7879560191d3a76550bef3"
+    position:
+      x: -292.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 9
+      hair: 9
+      beard: 0
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 311
+      pants: 312
+      hat: 0
+      backpack: 0
+      vest: 0
+      mask: 185
+      glasses: 727
+
+  - id: "mil_ammo"
+    playerName: "Поставщик боеприпасов"
+    characterName: "Military"
+    dialogueGuid: "f55d5c70cbd4608fe46765c568816337"
+    position:
+      x: -294.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 10
+      hair: 10
+      beard: 2
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 307
+      pants: 308
+      hat: 433
+      backpack: 253
+      vest: 310
+      mask: 0
+      glasses: 0
+
+  - id: "mil_clothing"
+    playerName: "Военный интендант"
+    characterName: "Military"
+    dialogueGuid: "53dc7e70ff4ed1a7bc0b23d35989cd44"
+    position:
+      x: -296.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 11
+      hair: 11
+      beard: 0
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 235
+      pants: 236
+      hat: 237
+      backpack: 0
+      vest: 238
+      mask: 0
+      glasses: 0
+
+  - id: "mil_guns"
+    playerName: "Оружейник"
+    characterName: "Military"
+    dialogueGuid: "5c3608c33a64115dc44f2f7d05836baa"
+    position:
+      x: -298.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 12
+      hair: 12
+      beard: 1
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 1171
+      pants: 1172
+      hat: 1525
+      backpack: 1170
+      vest: 1169
+      mask: 0
+      glasses: 0
+
+  - id: "mil_melee"
+    playerName: "Инструктор по ближнему бою"
+    characterName: "Military"
+    dialogueGuid: "cee57f9948d0ed24a1b6c4e85deed614"
+    position:
+      x: -300.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 13
+      hair: 13
+      beard: 0
+      skinColor: "#E0C0A0"
+      hairColor: "#604020"
+    clothing:
+      shirt: 307
+      pants: 308
+      hat: 1388
+      backpack: 0
+      vest: 310
+      mask: 0
+      glasses: 0
+
+  - id: "mil_throwable"
+    playerName: "Специалист по взрывчатке"
+    characterName: "Military"
+    dialogueGuid: "75909906272086d21c298e1023443634"
+    position:
+      x: -302.0
+      y: 100.0
+      z: -132.0
+    rotation: 180.0
+    appearance:
+      face: 14
+      hair: 14
+      beard: 2
+      skinColor: "#D3B39C"
+      hairColor: "#2D2D2D"
+    clothing:
+      shirt: 307
+      pants: 308
+      hat: 309
+      backpack: 253
+      vest: 310
+      mask: 0
+      glasses: 0

@@ -1,0 +1,6 @@
+id: GrenadierZombies
+name: GrenadierZombies
+version: 1.0.0
+description: Replaces acid zombie spit attacks with throwable grenades (flashbangs, frags, etc.)
+authors:
+  - Danil

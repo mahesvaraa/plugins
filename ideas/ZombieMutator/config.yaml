@@ -1,0 +1,59 @@
+# ZombieMutator Configuration
+enabled: true
+
+# Total chance that a spawned zombie gets mutated (0.0 to 1.0)
+mutationChance: 0.85
+
+# Ambient modifiers across zombie zones:
+# Chance (0.0 - 1.0) for a zombie zone to be radioactive (Green smog + Alien green blood upon hit)
+radioactiveZoneChance: 0.35
+
+# Set to true to enforce permanent Blood Moon with glowing red eyes for all zombies
+alwaysFullMoonRedEyes: false
+
+# Visual Auras, Skins, Materials, and Bosses (Weights):
+visualWeights:
+  # Regular / Minor Infected:
+  NORMAL: 30             # Ordinary zombie skin
+  BURNER: 12             # Burning flames, smoke, and embers all over body
+  ACID: 10               # Dripping corrosive bubbling green acid
+  FLANKER_STALK: 10      # Semi-transparent ghostly silhouette
+  FLANKER_FRIENDLY: 5    # Stalker flanker stance
+  SPIRIT: 8              # Mystic glowing purple/blue ghost
+  DL_RED_VOLATILE: 10    # Dying Light red bloody flesh volatile
+  DL_BLUE_VOLATILE: 8    # Dying Light blue night alpha volatile
+
+  # Giant & Map Bosses (all default to weight 1 as rare encounters):
+  MEGA: 1                # Giant classic boss (1.55x scale)
+  BOSS_MAGMA: 1          # Molten lava cracked Hawaii magma skin
+  BOSS_SPIRIT: 1         # Giant glowing spirit boss
+  BOSS_NUCLEAR: 1        # Radioactive toxic green sludge & smog
+  BOSS_ELECTRIC: 1       # Crackling blue lightning arcs & hand spark
+  BOSS_FIRE: 1           # Giant flaming boss with jaw fire system
+  BOSS_WIND: 1           # Wind tornado storm boss
+  BOSS_ALL: 1            # Hybrid elemental boss with all visual auras
+  BOSS_ELVER_STOMPER: 1  # Bullet-resistant Elver titan (90% bullet reduction)
+  BOSS_KUWAIT: 1         # Kuwait flashbang & vehicle-damaging boss
+  BOSS_BUAK_FINAL: 1     # Buak final boss (glowing red eyes in the dark)
+  BOSS_BUAK_FIRE: 1      # Buak fire boss (glowing red eyes)
+  BOSS_BUAK_WIND: 1      # Buak wind boss (glowing red eyes)
+  BOSS_BUAK_ELECTRIC: 1  # Buak electric boss (glowing red eyes)
+
+# Locomotion Styles (Weights):
+locomotionWeights:
+  Walker: 45             # Standard upright human walk
+  Sprinter: 40           # Rabid beast on all fours (gallop)
+  Crawler: 15            # Legless belly crawl
+
+# Active Combat Abilities:
+abilities:
+  allowSpecialAttacks: true
+  attackCooldownMin: 5.0
+  attackCooldownMax: 11.0
+  weights:
+    None: 25
+    FireBreath: 18       # Spews torrent of fire from jaw
+    Lightning: 16        # Sparks hand and strikes player with electricity
+    Boulder: 15          # Overhead rock throw
+    Stomp: 14            # Ground slam shockwave
+    Spit: 12             # Corrosive acid projectile

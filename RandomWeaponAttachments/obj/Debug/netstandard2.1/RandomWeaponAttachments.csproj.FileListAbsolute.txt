@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\bin\Debug\netstandard2.1\RandomWeaponAttachments.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\bin\Debug\netstandard2.1\RandomWeaponAttachments.dll
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\bin\Debug\netstandard2.1\RandomWeaponAttachments.pdb
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.dll
+C:\Users\danil\Documents\unturned\WindSurf\RandomWeaponAttachments\obj\Debug\netstandard2.1\RandomWeaponAttachments.pdb

@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\bin\Debug\netstandard2.1\TornadoEvent.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\bin\Debug\netstandard2.1\TornadoEvent.dll
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\bin\Debug\netstandard2.1\TornadoEvent.pdb
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.dll
+C:\Users\danil\Documents\unturned\WindSurf\ideas\TornadoEvent\obj\Debug\netstandard2.1\TornadoEvent.pdb

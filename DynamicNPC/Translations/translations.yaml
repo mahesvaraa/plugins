@@ -1,0 +1,6 @@
+# DynamicNPC Translations
+# You can use {0}, {1}, etc. for arguments
+
+NPC_TALK_ERROR: "Ошибка: Не удалось найти диалог для этого NPC."
+NPC_INTERACT_HINT: "Нажмите {0} чтобы поговорить с NPC"
+COMMAND_DEBUG_USAGE: "Использование: /npcdebug"

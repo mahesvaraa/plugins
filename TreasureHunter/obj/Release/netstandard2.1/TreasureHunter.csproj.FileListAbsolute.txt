@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\bin\Release\netstandard2.1\TreasureHunter.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\bin\Release\netstandard2.1\TreasureHunter.dll
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\bin\Release\netstandard2.1\TreasureHunter.pdb
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\bin\Release\netstandard2.1\ru\TreasureHunter.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\ru\TreasureHunter.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\ru\TreasureHunter.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.dll
+C:\Users\danil\Documents\unturned\WindSurf\TreasureHunter\obj\Release\netstandard2.1\TreasureHunter.pdb

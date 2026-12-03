@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\bin\Release\UnturnedReplay.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\bin\Release\UnturnedReplay.dll
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\bin\Release\UnturnedReplay.pdb
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.dll
+C:\Users\danil\Documents\unturned\WindSurf\UnturnedReplayMod\obj\Release\UnturnedReplay.pdb

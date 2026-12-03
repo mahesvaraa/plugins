@@ -1,0 +1,6 @@
+name: RandomVaults
+version: 1.0.0
+author: TraeAI
+description: Automatically spawns and manages vaults in random locations on the map.
+entryPoint: RandomVaults.RandomVaultsPlugin
+pluginDependencies: []

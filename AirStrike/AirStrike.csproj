@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AirStrike</AssemblyName>
+    <RootNamespace>AirStrike</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenMod.Unturned" Version="3.8.10" />
+    <PackageReference Include="Lib.Harmony" Version="2.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="config.yaml" LogicalName="AirStrike.config.yaml" />
+    <EmbeddedResource Include="openmod.plugin.yaml" LogicalName="AirStrike.openmod.plugin.yaml" />
+    <EmbeddedResource Include="Translations\translations.yaml" LogicalName="AirStrike.Translations.translations.yaml" />
+    <EmbeddedResource Include="Translations\translations.ru.yaml" LogicalName="AirStrike.Translations.translations.ru.yaml" />
+  </ItemGroup>
+
+</Project>

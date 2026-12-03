@@ -1,0 +1,39 @@
+# Armor Plate System Configuration
+
+# The ID of the item used as an armor plate
+plateItemId: 67 # Metal Scrap
+
+# How much armor (in percent) one plate restores
+armorPerPlate: 20
+
+# Maximum armor percentage
+maxArmor: 100
+
+# The key used to replenish armor
+# Options: Hotkey1, Hotkey2, Hotkey3, Hotkey4, Reload
+# Note: "Reload" will work when you press 'R' while holding a gun.
+# Note: "Hotkey1" to "Hotkey4" correspond to the keys configured in Unturned settings (usually , . / ;)
+replenishKey: "Reload"
+
+# Cooldown between replenishing armor (in seconds)
+replenishCooldown: 1.0
+# How often to sync armor to client (in seconds) to prevent UI desync
+syncInterval: 0.1
+# Should stamina be infinite? (Required for armor system to not block movement)
+infiniteStamina: true
+
+# Use oxygen bar for armor display? (Highly recommended)
+# This will replace the oxygen bar with armor. Stamina will stay at 100%.
+useOxygenForArmor: true
+
+# Effect ID to play when replenishing armor (0 to use default sound)
+replenishEffectId: 0
+
+# Effect ID to play when armor takes damage
+armorHitEffectId: 0
+
+# Effect ID to play when armor breaks (reaches 0)
+armorBreakEffectId: 0
+
+# Custom UI Effect ID for armor bar (0 to use stamina bar proxy)
+armorUIEffectId: 0

@@ -1,0 +1,42 @@
+# RandomVaults Configuration
+
+# Total number of vaults to maintain on the map
+VaultsCount: 20
+
+# Interval in minutes to check and replenish vaults
+UpdateIntervalMinutes: 60
+
+# ID of the barricade to use as a vault (328 is Metal Locker)
+VaultBarricadeId: 328
+
+# Health of the vault
+VaultHealth: 1000
+
+# Spawning parameters
+Spawn:
+  MinX: -2000
+  MaxX: 2000
+  MinZ: -2000
+  MaxZ: 2000
+  RaycastHeight: 500
+  MaxSpawnAttempts: 50
+
+# Loot table: items that can be found in the vault
+LootTable:
+  - ItemId: 17
+    Chance: 0.5
+    MinAmount: 1
+    MaxAmount: 5
+  - ItemId: 363
+    Chance: 0.1
+    MinAmount: 1
+    MaxAmount: 1
+  - ItemId: 81
+    Chance: 0.3
+    MinAmount: 2
+    MaxAmount: 4
+
+# Message settings
+Messages:
+  AnnounceSpawn: true
+  AnnounceDestruction: true

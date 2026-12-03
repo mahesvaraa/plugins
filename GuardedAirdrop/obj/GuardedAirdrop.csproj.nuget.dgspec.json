@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\GuardedAirdrop\\GuardedAirdrop.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\GuardedAirdrop\\GuardedAirdrop.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\GuardedAirdrop\\GuardedAirdrop.csproj",
+        "projectName": "GuardedAirdrop",
+        "projectPath": "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\GuardedAirdrop\\GuardedAirdrop.csproj",
+        "packagesPath": "C:\\Users\\danil\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\GuardedAirdrop\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\danil\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "Krafs.Publicizer": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.2.1, )"
+            },
+            "OpenMod.API": {
+              "target": "Package",
+              "version": "[3.8.10, )"
+            },
+            "OpenMod.Core": {
+              "target": "Package",
+              "version": "[3.8.10, )"
+            },
+            "OpenMod.UnityEngine": {
+              "target": "Package",
+              "version": "[3.8.10, )"
+            },
+            "OpenMod.Unturned": {
+              "target": "Package",
+              "version": "[3.8.10, )"
+            },
+            "OpenMod.Unturned.Redist": {
+              "include": "Compile",
+              "target": "Package",
+              "version": "[3.23.12.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

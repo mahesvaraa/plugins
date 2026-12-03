@@ -1,0 +1,3 @@
+lock_acquired: "<color=red>[ЦЕЛЬ ЗАХВАЧЕНА]</color>"
+lock_lost: "<color=yellow>[ЗАХВАТ СБРОШЕН]</color>"
+locking: "<color=yellow>Захват цели...</color>"

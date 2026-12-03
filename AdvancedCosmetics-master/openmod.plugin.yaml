@@ -1,0 +1,6 @@
+name: Feli.AdvancedCosmetics
+version: 1.0.0
+author: Feli
+description: Allows your users to setup their cosmetics with commands
+entryPoint: Feli.OpenMod.AdvancedCosmetics.Plugin
+pluginDependencies: []

@@ -1,0 +1,7 @@
+id: UIEffectPlugin
+name: UIEffectPlugin
+version: 1.0.0
+author: Danil
+description: Plugin for positioning UI effects with spacers
+entryPoint: UIEffectPlugin.Plugin
+pluginDependencies: []

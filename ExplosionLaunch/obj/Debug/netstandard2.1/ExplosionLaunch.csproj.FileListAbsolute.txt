@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\ExplosionLaunch\bin\Debug\netstandard2.1\ExplosionLaunch.deps.json
+C:\Users\danil\Documents\unturned\ExplosionLaunch\bin\Debug\netstandard2.1\ExplosionLaunch.dll
+C:\Users\danil\Documents\unturned\ExplosionLaunch\bin\Debug\netstandard2.1\ExplosionLaunch.pdb
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.dll
+C:\Users\danil\Documents\unturned\ExplosionLaunch\obj\Debug\netstandard2.1\ExplosionLaunch.pdb

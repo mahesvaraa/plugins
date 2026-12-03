@@ -1,0 +1,430 @@
+ALL_REPAIRED: Все ваши предметы были починены.
+ALREADY_FROZEN: Этот игрок уже заморожен.
+AMMO_FAILED: Не удалось выдать магазин для оружия в руках!
+AMMO_NOT_GUN: Вы не держите оружие в руках!
+AMMO_SUCCESS: 'Выдано <color=yellow>{0}</color> магазинов ''<color=yellow>{1}</color>'' (ID: <color=yellow>{2}</color>)'
+ANYONE_ONLINE: На сервере нет игроков.
+BACK_NO_PREVIOUS: Предыдущая позиция не найдена.
+BACK_SUCCESS: Вы были возвращены на предыдущую позицию.
+ALREADY_WAITING: Вы уже ожидаете телепортации!
+ECONOMY_NOT_AVAILABLE: Экономика недоступна на этом сервере.
+EXPERIENCE_GIVEN_SELF: Вы получили <color=yellow>{0}</color> опыта.
+INVENTORY_CLEARED: Ваш инвентарь был очищен.
+INVENTORY_CLEARED_ALL: Инвентарь всех игроков был очищен.
+INVENTORY_CLEARED_PLAYER: Вы очистили инвентарь игрока <color=yellow>{0}</color>.
+INVENTORY_SAVED: Инвентарь сохранен в слот '<color=yellow>{0}</color>'.
+INVENTORY_LOADED: Инвентарь из слота '<color=yellow>{0}</color>' <color=green>успешно</color> загружен.
+INVENTORY_NOT_FOUND: Сохраненный инвентарь в слоте '<color=yellow>{0}</color>' не найден.
+INVENTORY_SLOTS: 'Ваши сохраненные слоты: <color=yellow>{0}</color>'
+INVENTORY_NO_SLOTS: У вас нет сохраненных слотов инвентаря.
+KIT_GIVEN: Вы получили набор '<color=yellow>{0}</color>'.
+WARPS_NONE: Доступных варпов нет.
+WARPS_LIST: 'Доступные варпы: <color=yellow>{0}</color>'
+ASCENDED: Вы поднялись на <color=yellow>{0}</color> 'метров'
+ASCEND_NOTHING_ABOVE: Над вами ничего нет. Используйте <color=cyan>/ascend</color> <количество>, чтобы указать большую высоту.
+ATTACHMENT_FAIL: Не удалось добавить обвес! Убедитесь, что вы держите оружие.
+ATTACHMENT_NOT_FOUND: Обвес '<color=yellow>{0}</color>' не найден.
+ATTACHMENT_SUCCESS: Обвес <color=yellow>{0}</color> (<color=yellow>{1}</color>) <color=green>успешно</color> добавлен на ваше оружие.
+AUTO_REFUEL_DISABLED: Авто-заправка <color=red>выключена</color>!
+AUTO_REFUEL_ENABLED: Авто-заправка <color=green>включена</color>!
+AUTO_RELOAD_DISABLED: Авто-перезарядка <color=red>выключена</color>!
+AUTO_RELOAD_ENABLED: Авто-перезарядка <color=green>включена</color>!
+AUTO_REPAIR_DISABLED: Авто-ремонт <color=red>выключена</color>!
+AUTO_REPAIR_ENABLED: Авто-ремонт <color=green>включена</color>!
+BARRICADE_REMOVED: Баррикада <color=green>успешно</color> удалена.
+AutoAnnouncer_Message1: Добро пожаловать на наш сервер!
+AutoAnnouncer_Message2: Используйте <color=cyan>/help</color>, чтобы увидеть доступные команды.
+BLACKLISTED_ITEM: Предмет <color=yellow>{0}</color> (<color=yellow>{1}</color>) находится в черном списке и не может быть выдан.
+BLACKLISTED_ITEM_CRAFT: Предмет <color=yellow>{0}</color> (<color=yellow>{1}</color>) находится в черном списке и не может быть скрафчен.
+BLACKLISTED_ITEM_USE: Предмет <color=yellow>{0}</color> (<color=yellow>{1}</color>) находится в черном списке и не может быть использован.
+BLACKLISTED_ITEM_PICKUP: Предмет <color=yellow>{0}</color> (<color=yellow>{1}</color>) находится в черном списке и не может быть поднят.
+AUTO_CLOSE_DOOR_ENABLED: Автоматическое закрытие дверей <color=green>включено</color>.
+BLACKLISTED_VEHICLE: Вы не можете спавнить '<color=yellow>{0}</color>', так как он в черном списке.
+BOOM_SUCCESS: Взрывы <color=green>успешно</color> созданы!
+CANNOT_TELEPORT_DRIVING: Вы не можете телепортироваться, находясь в транспорте.
+CHAT_ANTI_SPAM: Анти-спам активен; подождите перед следующим сообщением.
+CHATCOLOR_SUCCESS: Цвет чата изменен на <color=yellow>{0}</color>.
+CHATCOLOR_INVALID: 'Неверный формат цвета. Используйте HEX (например, #FF0000) или R G B (например, 255 0 0).'
+CHATCOLOR_RESET: Цвет чата сброшен.
+CLEARED_EMPTY_VEHICLES: Удалено <color=yellow>{0}</color> пустых транспортных средств!
+CLEARED_ITEMS: Удалено <color=yellow>{0}</color> предметов!
+CLEARED_ZOMBIES: Удалено <color=yellow>{0}</color> зомби!
+CLEARED_BARRICADES: Удалено <color=yellow>{0}</color> баррикад!
+CLEARED_STRUCTURES: Удалено <color=yellow>{0}</color> структур!
+CLEAR_HELP: 'Использование очистки: <color=cyan>/clear</color> <флаги> [дистанция]. Флаги: -i (предметы), -ev (пустые машины), -z (зомби), -b (баррикады), -s (структуры), -a (всё)'
+CLEAR_USAGE_CONSOLE: Эта команда не может очищать пустые транспортные средства, зомби, баррикады или структуры из консоли. Пожалуйста, укажите расстояние для предметов.
+CLEAR_VEHICLES: Все транспортные средства были удалены!
+COMMAND_ERROR_OCURRED: Произошла <color=red>ошибка</color> при выполнении этой команды. Пожалуйста, свяжитесь с администрацией!
+COMMAND_ERROR_OCURRED_ADMIN: Произошла <color=red>ошибка</color> при выполнении этой команды. Проверьте консоль для получения дополнительной информации.
+COMMAND_NO_MONEY: Вам нужно как минимум (<color=yellow>{0}</color><color=yellow>{1}</color>) для использования этой команды.
+COMMAND_NO_PERMISSION: У вас нет доступа к этой команде.
+NO_PERMISSION: 'У вас нет разрешения на использование этой команды: <color=yellow>{0}</color>'
+COMMAND_NO_PERMISSION_WITH_PERM: 'У вас нет доступа к этой команде (Права: <color=yellow>{0}</color>).'
+COMMAND_PAID: Вы заплатили (<color=yellow>{0}</color><color=yellow>{1}</color>) за использование этой команды.
+CONSOLE_CANNOT_EXECUTE: Эта команда не может быть выполнена из консоли.
+CREATED_KIT: Вы создали новый кит с именем '<color=yellow>{0}</color>'!
+COMMAND_COOLDOWN: Вы должны подождать <color=yellow>{0}</color>, чтобы использовать эту команду снова.
+DAY: день
+DAYS: дней
+DEATH_ANIMAL: <color=yellow>{0}</color> был растерзан животным!
+DEATH_ARENA: <color=yellow>{0}</color> был убит на арене!
+DEATH_BLEEDING: <color=yellow>{0}</color> истек кровью!
+DEATH_BONES: <color=yellow>{0}</color> разбился при падении!
+DEATH_BREATH: <color=yellow>{0}</color> задохнулся!
+DEATH_BURNING: <color=yellow>{0}</color> сгорел заживо!
+DEATH_FOOD: <color=yellow>{0}</color> умер от голода!
+DEATH_FREEZING: <color=yellow>{0}</color> замерз насмерть!
+DEATH_GRENADE: <color=yellow>{0}</color> был взорван гранатой!
+DEATH_GUN: <color=yellow>{0}</color> был застрелен в <color=yellow>{1}</color> игроком <color=yellow>{2}</color>!
+DEATH_INFECTION: <color=yellow>{0}</color> умер от инфекции!
+DEATH_KILL: <color=yellow>{0}</color> был убит.
+DEATH_LANDMINE: <color=yellow>{0}</color> подорвался на мине!
+DEATH_MELEE: <color=yellow>{0}</color> был заколот в <color=yellow>{1}</color> игроком <color=yellow>{2}</color>!
+DEATH_PUNCH: <color=yellow>{0}</color> был забит до смерти в <color=yellow>{1}</color> игроком <color=yellow>{2}</color>!
+DEATH_ROADKILL: <color=yellow>{0}</color> был задавлен на <color=yellow>{1}</color>!
+DEATH_SHRED: <color=yellow>{0}</color> был разорван в клочья!
+DEATH_SUICIDE: <color=yellow>{0}</color> покончил с собой!
+DEATH_VEHICLE: <color=yellow>{0}</color> погиб при взрыве машины!
+DEATH_WATER: <color=yellow>{0}</color> умер от жажды!
+DEATH_ZOMBIE: <color=yellow>{0}</color> был съеден зомби!
+DEATH_MISSILE: <color=yellow>{0}</color> погиб от попадания ракеты!
+DEATH_CHARGE: <color=yellow>{0}</color> подорвался на заряде!
+DEATH_SPLASH: <color=yellow>{0}</color> погиб от взрывной волны!
+DEATH_SENTRY: <color=yellow>{0}</color> был расстрелян турелью!
+DEATH_ACID: <color=yellow>{0}</color> растворился в кислоте!
+DEATH_BOULDER: <color=yellow>{0}</color> был раздавлен камнем!
+DEATH_BURNER: <color=yellow>{0}</color> сгорел дотла!
+DEATH_SPIT: <color=yellow>{0}</color> был убит плевком зомби!
+DEATH_SPARK: <color=yellow>{0}</color> погиб от удара молнии!
+DELETED_KIT: Вы удалили кит '<color=yellow>{0}</color>'.
+MUTE_SUCCESS: 'Игрок <color=yellow>{0}</color> был замучен на <color=yellow>{1}</color>. Причина: <color=yellow>{2}</color>'
+MUTE_NOTIFICATION: 'Вы были замучены на <color=yellow>{0}</color>. Причина: <color=yellow>{1}</color>'
+MUTED_MESSAGE: 'Вы замучены! Оставшееся время: <color=yellow>{0}</color>. Причина: <color=yellow>{1}</color>'
+UNMUTE_SUCCESS: Игрок <color=yellow>{0}</color> был размучен.
+UNMUTE_NOTIFICATION: Вы были размучены.
+ARREST_ARRESTED: Вы арестовали <color=yellow>{0}</color>.
+ARREST_RELEASED: Вы освободили <color=yellow>{0}</color>.
+ARREST_VICTIM_ARRESTED: Вы были арестованы игроком <color=yellow>{0}</color>.
+ARREST_VICTIM_RELEASED: Вы были освобождены игроком <color=yellow>{0}</color>.
+ARREST_CANNOT_ARREST_SELF: Вы не можете арестовать самого себя.
+RESERVED_SLOTS_FULL: Сервер заполнен. Оставшиеся слоты зарезервированы.
+AUTOSHUTDOWN_WARNING: Внимание! Сервер будет перезагружен через <color=yellow>{0}</color>.
+WEATHER_CHANGED: Погода изменена на <color=yellow>{0}</color>.
+WEATHER_CLEARED: Погода очищена.
+WEATHER_NOT_FOUND: Погода '<color=yellow>{0}</color>' не найдена.
+WEATHER_NOT_FOUND_LIST: 'Погода ''<color=yellow>{0}</color>'' не найдена. Доступные типы на этой карте: <color=yellow>{1}</color>'
+DESCENDED: Вы спустились на <color=yellow>{0}</color> метров.
+DESCEND_NOTHING_BELOW: Под вами ничего нет. Используйте <color=cyan>/descend</color> <количество>, чтобы указать большую высоту.
+SUICIDE_MESSAGE: Вы покончили жизнь самоубийством.
+DESTROY_INVALID: Объект, на который вы смотрите, не является баррикадой или структурой.
+DOOR_INVALID: Объект, на который вы смотрите, не является дверью.
+DOOR_TOGGLED: Дверь <color=yellow>{0}</color>.
+DROPKIT_LOCATION: 'Кит ''<color=yellow>{0}</color>'' сброшен в точке (x: {1:0.00}, y: {2:0.00}, z: {3:0.00})'
+DROPKIT_PLAYER: Кит '<color=yellow>{0}</color>' сброшен на позицию игрока '<color=yellow>{1}</color>'.
+DROPKIT_SENDER: Кит '<color=yellow>{0}</color>' сброшен на вашу позицию.
+EMPTY_HANDS: Вы ничего не держите в руках.
+EVERYONE: все
+EXPERIENCE_GIVEN: Вы выдали <color=yellow>{0}</color> опыта игроку <color=yellow>{1}</color>.
+EXPERIENCE_LOST: Вы потеряли <color=yellow>{0}</color> опыта.
+EXPERIENCE_RECEIVED: Вы получили <color=yellow>{0}</color> опыта.
+EXPERIENCE_TAKE: Вы забрали <color=yellow>{0}</color> опыта у <color=yellow>{1}</color>.
+REPUTATION_GIVEN: Вы выдали <color=yellow>{0}</color> репутации игроку <color=yellow>{1}</color>.
+REPUTATION_LOST: Вы потеряли <color=yellow>{0}</color> репутации.
+REPUTATION_RECEIVED: Вы получили <color=yellow>{0}</color> репутации.
+REPUTATION_TAKE: Вы забрали <color=yellow>{0}</color> репутации у <color=yellow>{1}</color>.
+REPUTATION_GIVEN_EVERYONE: Вы выдали <color=yellow>{0}</color> репутации всем игрокам.
+REPUTATION_TAKE_EVERYONE: Забрали <color=yellow>{0}</color> репутации у всех игроков.
+FAILED_FIND_PLACE_OR_PLAYER: Не удалось найти место или игрока с именем '<color=yellow>{0}</color>'.
+FREECAM_OFF: Свободная камера <color=red>выключена</color>!
+FREECAM_ON: Свободная камера <color=green>включена</color>!
+FROZEN_ALL: Вы заморозили всех игроков!
+FROZEN_PLAYER: Вы были заморожены игроком <color=yellow>{0}</color>!
+FROZEN_TARGET: Вы были заморожены!
+FROZEN_SENDER: Игрок <color=yellow>{0}</color> был заморожен!
+FLY_DISABLED: Режим полета <color=red>выключен</color>!
+FLY_DISABLED_OTHER: Режим полета <color=red>выключен</color> для <color=yellow>{0}</color>!
+FLY_ENABLED: Режим полета <color=green>включен</color>!
+FLY_ENABLED_OTHER: Режим полета <color=green>включен</color> для <color=yellow>{0}</color>!
+COMMAND_ITEM_USAGE: 'Использование: <color=cyan>/item</color> [предмет] [<количество>] ИЛИ <color=cyan>/item</color> [игрок|all] [предмет] [<количество>]'
+GIVEN_ITEM: Вы выдали <color=yellow>{0}</color>x <color=yellow>{1}</color> (<color=yellow>{2}</color>) игроку '<color=yellow>{3}</color>'!
+GIVEN_ITEM_ALL: Вы выдали <color=yellow>{0}</color>x <color=yellow>{1}</color> (<color=yellow>{2}</color>) всем игрокам!
+GIVEN_VEHICLE: Вы выдали <color=yellow>{0}</color> (<color=yellow>{1}</color>) игроку '<color=yellow>{2}</color>'
+GIVEN_VEHICLE_ALL: Вы выдали <color=yellow>{0}</color> (<color=yellow>{1}</color>) всем игрокам.
+GRAVITY_CHANGED: Ваша гравитация изменена на <color=yellow>{0}</color>!
+HOUR: час
+HOURS: часов
+INVALID_BOOLEAN: Неверное значение '<color=yellow>{0}</color>'. Ожидалось 'true' или 'false'.
+INVALID_COORDS: Неверные координаты (<color=yellow>{0}</color>, <color=yellow>{1}</color>, <color=yellow>{2}</color>)!
+INVALID_ITEM_ID: Неверный ID предмета '<color=yellow>{0}</color>'.
+INVALID_ITEM_ID_NAME: Неверный ID или имя предмета '<color=yellow>{0}</color>'.
+INVALID_NUMBER: Неверное число '<color=yellow>{0}</color>'.
+INVALID_SKILL: 'Неверный навык: <color=yellow>{0}</color>'
+INVALID_STEAMID: SteamID '<color=yellow>{0}</color>' недействителен!
+INVALID_VEHICLE_ID: Неверный ID или имя транспорта '<color=yellow>{0}</color>'.
+INVENTORY_FULL: Ваш инвентарь полон; предметы сброшены на землю.
+ITEM_LIMIT: Вы не можете спавнить более <color=yellow>{0}</color> предметов за один раз.
+ITEM_NOT_FOUND: 'Предмет не найден: <color=yellow>{0}</color>'
+JUMP_CHANGED: Ваша высота прыжка изменена на <color=yellow>{0}</color>!
+JUMPMODE_ENABLED: Режим прыжков включен! Максимальное количество прыжков: <color=yellow>{0}</color>
+JUMPMODE_DISABLED: Режим прыжков выключен.
+JUMP_NO_POSITION: Позиция не найдена, попробуйте увеличить дистанцию с помощью <color=cyan>/jump</color> <расстояние>.
+JUMPED: 'Вы прыгнули в точку (x: {0:0.00}, y: {1:0.00}, z: {2:0.00}).'
+KICK_NO_SPECIFIED_REASON: Причина не указана
+KICKED_ALL: Кикнуто <color=yellow>{0}</color> игроков!
+KILL_ALL: Вы убили всех!
+KILL_PLAYER: Вы убили <color=yellow>{0}</color>!
+KILLED_ANIMALS: Убито <color=yellow>{0}</color> животных.
+KILLED_ZOMBIES: Убито <color=yellow>{0}</color> зомби.
+KIT_ALREADY_EXIST: Кит с именем '<color=yellow>{0}</color>' уже существует.
+KIT_COOLDOWN: Вы должны подождать <color=yellow>{0}</color>, чтобы использовать этот кит снова.
+KIT_GIVEN_RECEIVER: Вы получили кит '<color=yellow>{0}</color>'!
+KIT_GIVEN_SENDER: Кит '<color=yellow>{0}</color>' выдан игроку <color=yellow>{1}</color>!
+KIT_GIVEN_SENDER_ALL: Кит '<color=yellow>{0}</color>' выдан всем!
+KIT_GLOBAL_COOLDOWN: Вы должны подождать <color=yellow>{0}</color>, перед использованием другого кита.
+KIT_LIST: 'Доступные киты: <color=yellow>{0}</color>'
+KIT_NO_MONEY: Вам нужно как минимум (<color=yellow>{0}</color><color=yellow>{1}</color>) для использования этого кита.
+KIT_NO_PERMISSION: У вас нет доступа к этому киту.
+KIT_NONE: У вас нет доступа ни к одному киту.
+KIT_NONE_DEFINED: Киты не определены.
+KIT_NOT_EXIST: Кит '<color=yellow>{0}</color>' не существует. Используйте <color=cyan>/kits</color>, чтобы увидеть доступные киты.
+KIT_PAID: Вы заплатили (<color=yellow>{0}</color><color=yellow>{1}</color>) за использование этого кита.
+KIT_PROPERTY_UPDATED: Свойство '<color=yellow>{0}</color>' для кита '<color=yellow>{1}</color>' было обновлено на '<color=yellow>{2}</color>'.
+KIT_PROPERTY_UNKNOWN: 'Неизвестное свойство ''<color=yellow>{0}</color>''. Доступные свойства: cooldown, cost, resetcooldownwhendie.'
+HOME_TELEPORTED: Вы были телепортированы домой!
+HOME_NOT_FOUND: У вас не установлен дом. Используйте <color=cyan>/sethome</color>, чтобы установить дом.
+HOME_SET: Дом <color=green>успешно</color> установлен!
+HOME_DELETED: Ваш дом был удален.
+HOME_DELAY: Телепортация домой через <color=yellow>{0}</color> секунд...
+HOME_CANCELLED_MOVE: Телепортация отменена из-за движения.
+WILD_INVENTORY_CLEARED: Ваш инвентарь был очищен перед телепортацией.
+WILD_TELEPORTED: Вы были телепортированы в случайную точку.
+WILD_FAILED_FIND_SPOT: Не удалось найти подходящее место для телепортации.
+HOME_ALREADY_SET: У вас уже установлен дом. Используйте <color=cyan>/delhome</color>, чтобы сначала удалить его.
+LIMB_SKULL: голову
+LIMB_LEFT_HAND: левую кисть
+LIMB_RIGHT_HAND: правую кисть
+LIMB_LEFT_ARM: левую руку
+LIMB_RIGHT_ARM: правую руку
+LIMB_LEFT_FOOT: левую ступню
+LIMB_RIGHT_FOOT: правую ступню
+LIMB_LEFT_LEG: левую ногу
+LIMB_RIGHT_LEG: правую ногу
+LIMB_SPINE: тело
+LIMB_LEFT_BACK: левую часть спины
+LIMB_RIGHT_BACK: правую часть спины
+LIMB_LEFT_FRONT: левую часть груди
+LIMB_RIGHT_FRONT: правую часть груди
+MAX_SKILLS: Все ваши навыки были прокачаны до максимума.
+MAX_SKILLS_TARGET: Все навыки игрока '<color=yellow>{0}</color>' были прокачаны до максимума.
+MAX_SKILLS_ALL: Все навыки всех игроков были прокачаны до максимума.
+MAX_SKILLS_PERSISTENT_ENABLED: Все ваши навыки были прокачаны до максимума и не будут сбрасываться после смерти.
+MINUTE: минута
+MINUTES: минут
+MUST_POSITIVE: Значение должно быть положительным.
+NEGATIVE_OR_LARGE: Значение отрицательное или слишком большое!
+NO_LONGER_ONLINE: Этот игрок больше не в сети.
+NO_OBJECT: В вашем поле зрения не найден объект.
+NO_PLAYERS_FOR_KICK: Нет игроков для кика!
+NO_PLAYERS_FOR_TELEPORT: Нет игроков для телепортации!
+NOBODY_TO_REPLY: Вам некому ответить.
+NONE_FOR_REPLY: Вам некому ответить!
+NOT_DIED_YET: Вы еще не умирали.
+NOT_FROZEN: Этот игрок не заморожен.
+NOT_IN_VEHICLE: Вы не в транспорте.
+NUMBER_BETWEEN: Число должно быть между <color=yellow>{0}</color> and <color=yellow>{1}</color>
+ONLINE_PLAYERS: <color=yellow>{0}</color>/<color=yellow>{1}</color> игроков в сети.
+ONLY_NUMBERS: Используйте только числа.
+PERSPECTIVE_FIRST: Вид изменен на первое лицо.
+PERSPECTIVE_THIRD: Вид изменен на третье лицо.
+PING: 'Ваш пинг: <color=yellow>{0}</color>'
+PING_OTHER: 'Пинг <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+PLAYER_CANNOT_EXECUTE: Эту команду нельзя выполнить в игре.
+PLAYER_EXITED: <color=yellow>{0}</color> покинул игру.
+PLAYER_EXITEDICON: https:/<color=cyan>/avatars</color>.githubusercontent.com<color=cyan>/u</color><color=cyan>/16111599</color>?s=200&v=4.png
+PLAYER_JOINED: <color=yellow>{0}</color> присоединился к игре.
+PLAYER_JOINEDICON: https:/<color=cyan>/avatars</color>.githubusercontent.com<color=cyan>/u</color><color=cyan>/16111599</color>?s=200&v=4.png
+STAMINA_TOGGLED: 'Режим бесконечной выносливости: <color=yellow>{0}</color>'
+STAMINA_TOGGLED_OTHER: 'Режим бесконечной выносливости для <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+ENABLED: <color=green>ВКЛЮЧЕН</color>
+DISABLED: <color=red>ВЫКЛЮЧЕН</color>
+SWITCHPOS_SUCCESS: Позиции игроков <color=yellow>{0}</color> и <color=yellow>{1}</color> <color=green>успешно</color> изменены.
+SWITCHPOS_NOTIFY: Вы поменялись позициями с <color=yellow>{0}</color>.
+SWITCHPOS_SAME_PLAYER: Вы не можете поменять позиции одного и того же игрока.
+PLAYER_NOT_FOUND: Игрок '<color=yellow>{0}</color>' не найден!
+PLAYER_RESET: Игрок был сброшен.
+PLAYER_RESET_KICK: Вы были сброшены.
+POLL_ALREADY_VOTED: Вы уже голосовали в этом опросе.
+POLL_INFO: 'Информация об опросе ''<color=yellow>{0}</color>'': Название: <color=yellow>{0}</color>, Описание: <color=yellow>{1}</color>, ДА: <color=yellow>{2}</color>, НЕТ: <color=yellow>{3}</color>, Длительность: <color=yellow>{4}</color>'
+POLL_LIST: 'Запущенные опросы:'
+POLL_LIST_ITEM: '  Название: <color=yellow>{0}</color>, Описание: <color=yellow>{1}</color>'
+POLL_LIST_ENTRY: '  Название: <color=yellow>{0}</color>, ДА: <color=yellow>{2}</color>, НЕТ: <color=yellow>{3}</color>'
+POLL_NAME_IN_USE: Опрос с таким названием уже существует.
+POLL_NONE: Нет запущенных опросов.
+POLL_NOT_EXIST: Опрос с таким названием не существует.
+POLL_RUNNING: Опрос '<color=yellow>{0}</color>' запущен, используйте <color=cyan>/vote</color> yes|no для голосования.
+POLL_STARTED: 'Опрос ''<color=yellow>{0}</color>'' создан, используйте <color=cyan>/vote</color> yes|no для голосования: <color=yellow>{1}</color> (Длительность: <color=yellow>{2}</color> сек.)'
+POLL_STOPPED: 'Опрос ''<color=yellow>{0}</color>'' завершен. ДА: <color=yellow>{1}</color>, НЕТ: <color=yellow>{2}</color>'
+POLL_VOTED_NO: Вы проголосовали НЕТ в опросе '<color=yellow>{0}</color>'.
+POLL_VOTED_YES: Вы проголосовали ДА в опросе '<color=yellow>{0}</color>'.
+POLL_VOTED: Вы проголосовали <color=yellow>{1}</color> в опросе '<color=yellow>{0}</color>'.
+POLL_VOTE_FAILED: Не удалось проголосовать в опросе '<color=yellow>{0}</color>'.
+POLL_UNKNOWN_COMMAND: 'Неизвестная подкоманда опроса: <color=yellow>{0}</color>'
+POLL_HELP: 'Команды опросов: <color=cyan>/poll</color> start, <color=cyan>/poll</color> stop, <color=cyan>/poll</color> vote, <color=cyan>/poll</color> list, <color=cyan>/poll</color> info'
+POLL_START_USAGE: 'Использование: <color=cyan>/poll</color> start <название> <длительность> <описание>'
+POLL_STOP_USAGE: 'Использование: <color=cyan>/poll</color> stop <название>'
+POLL_VOTE_USAGE: 'Использование: <color=cyan>/poll</color> vote <название> <yes|no>'
+POLL_INFO_USAGE: 'Использование: <color=cyan>/poll</color> info <название>'
+POLL_INVALID_DURATION: Неверная длительность. Пожалуйста, введите число.
+POLL_INVALID_VOTE: Неверный голос. Используйте 'yes' или 'no'.
+POLL_ALREADY_EXISTS: Опрос с названием '<color=yellow>{0}</color>' уже существует.
+POLL_NOT_FOUND: Опрос с названием '<color=yellow>{0}</color>' не найден.
+POLL_NO_ACTIVE_POLLS: Нет активных опросов.
+POLL_ACTIVE_POLLS_HEADER: 'Активные опросы:'
+POLL_RUNNING_MESSAGE: 'Опрос ''<color=yellow>{0}</color>'' запущен: <color=yellow>{1}</color> (ДА: <color=yellow>{2}</color>, НЕТ: <color=yellow>{3}</color>)'
+POSITION: 'Ваша позиция: (x: {0:0.00}, y: {1:0.00}, z: {2:0.00})'
+POSITION_OTHER: 'Позиция <color=yellow>{0}</color>: (x: {1:0.00}, y: {2:0.00}, z: {3:0.00})'
+PVP_DISABLED: PVP <color=red>выключено</color>!
+PVP_ENABLED: PVP <color=green>включено</color>!
+SPY_MODE_ON: Режим шпиона <color=green>включен</color>.
+SPY_MODE_OFF: Режим шпиона <color=red>выключен</color>.
+RECEIVED_ITEM: Вы получили <color=yellow>{0}</color>x <color=yellow>{1}</color> (<color=yellow>{2}</color>)
+RECEIVED_VEHICLE: Вы получили <color=yellow>{0}</color> (<color=yellow>{1}</color>)
+RESPAWNED_ANIMALS: Животные <color=green>успешно</color> возрождены (<color=yellow>{0}</color>)!
+RESPAWNED_ITEMS: Предметы <color=green>успешно</color> возрождены (<color=yellow>{0}</color>)!
+RESPAWNED_VEHICLES: Транспорт <color=green>успешно</color> возрожден (<color=yellow>{0}</color>)!
+RESPAWNED_ZOMBIES: Зомби <color=green>успешно</color> возрождены (<color=yellow>{0}</color>)!
+RETURNED: Вы вернулись на место своей смерти.
+SALVAGE_TIME_CHANGED: Ваше время разбора изменено на <color=yellow>{0}</color>!
+SECOND: секунда
+SECONDS: секунд
+CLEAR_CONFIRM: 'Найдено объектов: <color=yellow>{0}</color>. Используйте <color=cyan>/clear</color> confirm для подтверждения или <color=cyan>/clear</color> abort для отмены.'
+CLEAR_ABORTED: Очистка отменена.
+CLEAR_NOTHING: Нечего подтверждать или отменять.
+TPHERE_SUCCESS: Игрок <color=yellow>{0}</color> телепортирован к вам.
+KEEP_INVENTORY_TOGGLED: 'Режим сохранения инвентаря: <color=yellow>{0}</color>'
+KEEP_INVENTORY_TOGGLED_OTHER: 'Режим сохранения инвентаря для <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+SWITCHPOSITION_SUCCESS: Вы поменялись местами с <color=yellow>{0}</color>.
+SPAWN_PROTECTION: Защита при появлении
+SPAWN_PROTECTION_STARTED: Защита при появлении активна на <color=yellow>{0}</color> сек.
+SPAWN_PROTECTION_ENDED: Защита при появлении закончилась.
+SKILL_SET: Уровень вашего навыка '<color=yellow>{0}</color>' установлен на <color=yellow>{1}</color>
+SKILL_SET_ALL: Уровень навыка '<color=yellow>{0}</color>' у всех игроков установлен на <color=yellow>{1}</color>.
+SKILL_SET_PLAYER: Уровень навыка '<color=yellow>{0}</color>' у игрока '<color=yellow>{1}</color>' установлен на <color=yellow>{2}</color>.
+SPAWNED_ITEM: Вы спавните (<color=yellow>{0}</color>x) <color=yellow>{1}</color>!
+SPAWNED_ITEM_AT: 'Вы спавните (<color=yellow>{0}</color>x) <color=yellow>{1}</color> в точке (x: {2:0.00}, y: {3:0.00}, z: {4:0.00})!'
+SPAWNED_VEHICLE_AT_PLAYER: Вы спавните транспорт на позиции игрока <color=yellow>{0}</color>.
+SPAWNED_VEHICLE_AT_POSITION: 'Вы спавните транспорт в точке (x: {0:0.00}, y: {1:0.00}, z: {2:0.00}).'
+SPEED_CHANGED: Ваша скорость передвижения изменена на <color=yellow>{0}</color>!
+SPEED_CHANGED_OTHER: Вы изменили скорость передвижения <color=yellow>{0}</color> на <color=yellow>{1}</color>!
+VANISH_ENABLED: <color=green>Ваниш</color> (<color=green>невидимость</color>) <color=green>включен</color>!
+VANISH_ENABLED_OTHER: <color=green>Ваниш</color> <color=green>включен</color> для <color=yellow>{0}</color>!
+VANISH_DISABLED: <color=green>Ваниш</color> <color=red>выключен</color>!
+VANISH_DISABLED_OTHER: <color=green>Ваниш</color> <color=red>выключен</color> для <color=yellow>{0}</color>!
+GOD_DISABLED: <color=green>Режим бога</color> <color=red>выключен</color>!
+GOD_DISABLED_OTHER: <color=green>Режим бога</color> <color=red>выключен</color> для <color=yellow>{0}</color>!
+GOD_ENABLED: <color=green>Режим бога</color> <color=green>включен</color>!
+GOD_ENABLED_OTHER: <color=green>Режим бога</color> <color=green>включен</color> для <color=yellow>{0}</color>!
+SPAWNED_ITEM_OTHER: Вы заспавнили (<color=yellow>{0}</color>x) <color=yellow>{1}</color> для <color=yellow>{2}</color>!
+ALL_REPAIRED_OTHER: Все предметы игрока <color=yellow>{0}</color> были починены.
+SPAWN_SUCCESS: Вы были телепортированы на точку спавна.
+HEAL_SUCCESS: Вы были исцелены!
+HEAL_SUCCESS_OTHER: Вы исцелили <color=yellow>{0}</color>!
+SYSTEM_TIME: 'Системное время: <color=yellow>{0}</color>'
+STORAGE_OPEN: Хранилище открыто.
+STORAGE_INVALID: Объект, на который вы смотрите, не является хранилищем!
+STRUCTURE_REMOVED: Структура <color=green>успешно</color> удалена.
+SUDO_EXECUTED: <color=yellow>{0}</color> выполнил команду '<color=yellow>{1}</color>'.
+TELEPORT_CANCELLED_MOVED: Телепортация отменена из-за движения.
+TELEPORT_DELAY: Вы будете телепортированы через <color=yellow>{0}</color>.
+TELEPORTED: Вы были телепортированы к '<color=yellow>{0}</color>'.
+TELEPORTED_TO_LOCATION: Вы были телепортированы в локацию '<color=yellow>{0}</color>'.
+FEATURE_DISABLED: Эта функция в данный момент отключена в конфигурации.
+TELEPORTED_OTHER_TO_LOCATION: Вы телепортировали игрока '<color=yellow>{0}</color>' в локацию '<color=yellow>{1}</color>'.
+WARP_ADDED: Варп '<color=yellow>{0}</color>' был добавлен.
+WARP_ALREADY_EXISTS: Варп с таким именем уже существует.
+WARP_DELETED: Варп '<color=yellow>{0}</color>' удален.
+WARP_NOT_FOUND: Варп '<color=yellow>{0}</color>' не найден.
+WARP_LIST_TITLE: 'Список варпов:'
+WARP_LIST_ENTRY: '- <color=yellow>{0}</color>'
+WARP_NO_WARPS: Нет доступных варпов.
+WARP_TELEPORTED: Вы были телепортированы на варп '<color=yellow>{0}</color>'.
+WARP_COORDINATES_ERROR: Не удалось получить координаты для варпа '<color=yellow>{0}</color>'.
+MORE_NO_LAST_ITEM: Вы еще не использовали команду /i.
+GOTOBED_NOT_FOUND: Кровать не найдена!
+GOTOBED_SUCCESS: Вы телепортированы к своей кровати.
+GOTOBED_MULTIPLE: 'У вас несколько кроватей: <color=yellow>{0}</color>. Используйте <color=cyan>/bed</color> <номер>, чтобы телепортироваться к конкретной.'
+GOTOBED_INVALID_INDEX: Неверный индекс кровати.
+COMPASS_TARGET: Ваш компас теперь указывает на <color=yellow>{0}</color>.
+BROADCAST_FORMAT: '[Объявление] <color=yellow>{0}</color>'
+TELEPORT_TO_LOCATION: Вы телепортированы в локацию <color=yellow>{0}</color>.
+WARP_TELEPORT_ERROR: <color=red>Ошибка</color> при телепортации на варп '<color=yellow>{0}</color>'.
+WARP_USAGE_ADD: 'Использование: <color=cyan>/addwarp</color> <название>'
+WARP_USAGE_DEL: 'Использование: <color=cyan>/delwarp</color> <название>'
+WARP_USAGE_WARP: 'Использование: <color=cyan>/warp</color> <название>'
+MSG_USAGE: 'Использование: <color=cyan>/msg</color> <игрок> <сообщение>'
+REPLY_USAGE: 'Использование: <color=cyan>/reply</color> <сообщение>'
+TPA_USAGE: 'Использование: <color=cyan>/tpa</color> <игрок | accept | deny | cancel>'
+TPA_NONE: У вас нет активных запросов на телепортацию.
+TPA_ACCEPTED_SENDER: Вы приняли запрос на телепортацию от <color=yellow>{0}</color>.
+TPA_ACCEPTED: <color=yellow>{0}</color> принял ваш запрос на телепортацию.
+TPA_DENIED_SENDER: Вы отклонили запрос на телепортацию от <color=yellow>{0}</color>.
+TPA_DENIED: <color=yellow>{0}</color> отклонил ваш запрос на телепортацию.
+TPA_CANCELLED: Вы отменили свой запрос на телепортацию.
+TPA_SENT: Запрос на телепортацию отправлен игроку <color=yellow>{0}</color>.
+TPA_RECEIVED: <color=yellow>{0}</color> хочет телепортироваться к вам. Введите <color=cyan>/tpa</color> accept чтобы принять.
+TPA_EXPIRED: Запрос на телепортацию к <color=yellow>{0}</color> истек.
+TPA_EXPIRED_RECEIVER: Запрос на телепортацию от <color=yellow>{0}</color> истек.
+PING_SELF: 'Ваш пинг: <color=yellow>{0}</color>'
+PING_UNKNOWN: 'Ваш пинг: неизвестен'
+VEHICLE_REPAIRED: Ваш транспорт <color=green>успешно</color> отремонтирован!
+VEHICLE_REPAIRED_ALL: <color=green>Успешно</color> отремонтировано <color=yellow>{0}</color> транспортных средств!
+VEHICLE_REFUELED: Ваш транспорт <color=green>успешно</color> заправлен!
+VEHICLE_REFUELED_ALL: <color=green>Успешно</color> заправлено <color=yellow>{0}</color> транспортных средств!
+TELEPORT_ALL_NO_PLAYERS: Нет других игроков в сети для телепортации!
+TELEPORTED_TO_PLAYER: Вы были телепортированы к '<color=yellow>{0}</color>'.
+TELEPORT_ALL_SUCCESS: Телепортировано <color=yellow>{0}</color> игроков к вам.
+TELEPORTED_OTHER_TO_PLAYER: Вы телепортировали '<color=yellow>{0}</color>' к '<color=yellow>{1}</color>'.
+TELEPORTED_TO_COORDS: 'Вы были телепортированы в точку (x: {0:0.00}, y: {1:0.00}, z: {2:0.00}).'
+TELEPORTED_OTHER_TO_COORDS: 'Вы телепортировали ''<color=yellow>{0}</color>'' в точку (x: {1:0.00}, y: {2:0.00}, z: {3:0.00}).'
+TELEPORTED_ALL_COORDS: 'Все игроки телепортированы в точку (x: {0:0.00}, y: {1:0.00}, z: {2:0.00})!'
+TELEPORTED_ALL_PLAYER: Все игроки телепортированы к <color=yellow>{0}</color>!
+TELEPORTED_ALL_YOU: Все игроки телепортированы к вам!
+TELEPORTED_BED: Вы были телепортированы к своей кровати.
+TPA_CANCELLED_MOVE_TARGET: Телепортация <color=yellow>{0}</color> отменена из-за их движения.
+TPA_CANNOT_TELEPORT: Не удалось телепортировать '<color=yellow>{0}</color>', так как он в транспорте.
+TPA_WHITELIST_NONE: Игрок не в белом списке.
+TPA_WHITELIST_ADDED: Игрок добавлен в белый список.
+TPA_WHITELIST_REMOVED: Игрок удален из белого списка.
+TPA_WHITELIST_ALREADY: Игрок уже в белом списке.
+PrivateMessage:
+  PlayerNotFound: Игрок '<color=yellow>{0}</color>' не найден!
+  FormatTo: '[От <color=yellow>{0}</color>]: <color=yellow>{1}</color>'
+  FormatFrom: '[Кому <color=yellow>{0}</color>]: <color=yellow>{1}</color>'
+  FormatSpy: '[Spy] [<color=yellow>{0}</color> -> <color=yellow>{1}</color>]: <color=yellow>{2}</color>'
+  NoOneToReply: Вам некому ответить!
+  PlayerOffline: Игрок, которому вы пытаетесь ответить, не в сети.
+CommandDisabled: Эта команда отключена администратором сервера.
+TPA_SENT_SENDER: Вы отправили запрос на телепортацию игроку <color=yellow>{0}</color>, используйте '<color=cyan>/tpa</color> cancel' для отмены.
+TPA_SUCCESS: Вы были телепортированы!
+TPA_YOURSELF: Вы не можете отправить запрос на телепортацию самому себе.
+TPA_ALREADY_SENT: Вы уже отправили запрос на телепортацию игроку <color=yellow>{0}</color>!
+UNFROZEN_ALL: Вы разморозили всех игроков!
+UNFROZEN_PLAYER: Вы были разморожены игроком <color=yellow>{0}</color>!
+UNFROZEN_TARGET: Вы были разморожены!
+UNFROZEN_SENDER: Игрок <color=yellow>{0}</color> был разморожен!
+USE_COOLDOWN: Подождите <color=yellow>{0}</color> секунд, чтобы использовать это снова.
+uessentials_command_disabled: Команда "<color=yellow>{0}</color>" отключена.
+uessentials_command_overridden: Команда "<color=yellow>{0}</color>" переопределена uEssentials.
+VEHICLE_REMOVED: Транспорт <color=green>успешно</color> уничтожен.
+VEHICLE_UNLOCK: Транспорт разблокирован.
+VEHICLE_ALREADY_LOCKED: Транспорт уже заперт.
+VEHICLE_LOCK: Транспорт заперт.
+VEHICLE_NOT_LOCKED: Транспорт не заперт.
+WARP_COOLDOWN: Вы будете телепортированы через <color=yellow>{0}</color> секунд.
+WARP_DEAD: Вы не можете использовать варп, пока мертвы.
+CHECKOWNER_SUCCESS: 'Владелец этого объекта (<color=yellow>{1}</color>): <color=yellow>{0}</color>'
+CHECKOWNER_NO_OWNER: У этого объекта (<color=yellow>{0}</color>) нет владельца.
+CHECKOWNER_LOOKING_NONE: Вы не смотрите ни на какой объект.
+REQUESTURL_SENT: 'Запрос URL отправлен игроку <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+ITEM_SPAWN_LIMIT_EXCEEDED: �� �� ������ ���������� ����� {0} ��������� �� ���.
+VEHICLE_LIMIT_EXCEEDED: �� �������� ������ � {0} ������ �����������. ���������� ����, ����� ���������� �����.

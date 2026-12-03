@@ -1,0 +1,6 @@
+name: UEssentialsOpenMod
+version: 1.0.0
+author: leonardosnt (порт: ваша команда)
+description: Порт плагина uEssentials с RocketMod на OpenMod
+entryPoint: UEssentialsOpenMod.UEssentialsOpenModPlugin
+pluginDependencies: []

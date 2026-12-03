@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\bin\Debug\netstandard2.1\UIEffectPlugin.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\bin\Debug\netstandard2.1\UIEffectPlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\bin\Debug\netstandard2.1\UIEffectPlugin.pdb
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\bin\Debug\netstandard2.1\ru\UIEffectPlugin.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\ru\UIEffectPlugin.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\ru\UIEffectPlugin.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\UIEffectPlugin\obj\Debug\netstandard2.1\UIEffectPlugin.pdb

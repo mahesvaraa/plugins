@@ -1,0 +1,4 @@
+messages:
+  no_plates: "You don't have any armor plates (Metal Scrap)!"
+  armor_replenished: "Armor replenished! Current level: {Amount}%"
+  armor_full: "Your armor is already full!"

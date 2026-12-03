@@ -1,0 +1,5 @@
+C:\Users\danil\Documents\unturned\WindSurf\EzVaults-OpenMod\EzVaults\obj\Debug\EzVaults.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\EzVaults-OpenMod\EzVaults\obj\Debug\EzVaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\EzVaults-OpenMod\EzVaults\obj\Debug\EzVaults.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\EzVaults-OpenMod\EzVaults\obj\Debug\EzVaults.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\EzVaults-OpenMod\EzVaults\obj\Debug\EzVaults.csproj.CoreCompileInputs.cache

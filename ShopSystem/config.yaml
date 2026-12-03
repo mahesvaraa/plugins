@@ -1,0 +1,35 @@
+# ShopSystem Configuration
+
+Economy:
+  DefaultBalance: 100.0
+  CurrencyName: "$"
+  CurrencySymbol: "$"
+
+Stats:
+  PointsPerKill: 10
+  PointsPerZombieKill: 1
+  PointsLostOnDeath: 5
+
+Shop:
+  CanBuyVehicles: true
+  DefaultItemPrice: 50.0
+  DefaultVehiclePrice: 500.0
+
+VaultSell:
+  VaultWidth: 10
+  VaultHeight: 10
+  PriceMultiplier: 0.5 # Multiplier for selling items (50% of buy price)
+
+Ranks:
+  Enabled: true
+  Ranks:
+    - Name: "Newbie"
+      MinPoints: 0
+    - Name: "Survivor"
+      MinPoints: 100
+    - Name: "Veteran"
+      MinPoints: 500
+    - Name: "Elite"
+      MinPoints: 1000
+    - Name: "Legend"
+      MinPoints: 5000

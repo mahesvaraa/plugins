@@ -1,0 +1,15 @@
+GUID 8f81395b1dc04bfa9ee1bf401b453e01
+Type Shirt
+ID 35001
+
+Asset_Bundle_Version 3
+Enable_Shader_Consolidation
+
+Size_X 2
+Size_Y 2
+Armor 1.0
+
+// Включаем подмену 3D-сетки тела и материала игрока
+Has_1P_Character_Mesh_Override true
+Character_Mesh_3P_Override_LODs 1
+Has_Character_Material_Override true

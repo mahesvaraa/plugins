@@ -1,0 +1,7 @@
+DOWNED: "You are wounded! Wait for help or you will die."
+REVIVED: "You have been rescued!"
+SELF_REVIVE_FAILED: "Attempt to overcome the pain: Failed"
+SELF_REVIVE_SUCCESS: "Attempt to overcome the pain: Success"
+RESCUE_STARTED: "You are being rescued by {0}..."
+RESCUING: "Rescuing {0}..."
+DIED: "You died from your wounds."

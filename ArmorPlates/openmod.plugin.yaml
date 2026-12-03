@@ -1,0 +1,7 @@
+id: ArmorPlates
+name: ArmorPlates
+version: 1.0.0
+author: danil
+description: Armor Plate system for Unturned
+entryPoint: ArmorPlates.ArmorPlatesPlugin
+website: https://example.com

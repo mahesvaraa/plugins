@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\bin\Release\netstandard2.1\RandomVaults.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\bin\Release\netstandard2.1\RandomVaults.dll
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\bin\Release\netstandard2.1\RandomVaults.pdb
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\bin\Release\netstandard2.1\ru\RandomVaults.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\ru\RandomVaults.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\ru\RandomVaults.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.dll
+C:\Users\danil\Documents\unturned\WindSurf\RandomVaults\obj\Release\netstandard2.1\RandomVaults.pdb

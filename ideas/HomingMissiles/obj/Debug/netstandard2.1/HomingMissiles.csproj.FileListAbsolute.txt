@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\bin\Debug\netstandard2.1\HomingMissiles.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\bin\Debug\netstandard2.1\HomingMissiles.dll
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\bin\Debug\netstandard2.1\HomingMissiles.pdb
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\bin\Debug\netstandard2.1\ru\HomingMissiles.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\ru\HomingMissiles.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\ru\HomingMissiles.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.dll
+C:\Users\danil\Documents\unturned\WindSurf\ideas\HomingMissiles\obj\Debug\netstandard2.1\HomingMissiles.pdb

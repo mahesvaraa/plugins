@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\bin\Debug\netstandard2.1\uEssentialsOpenMod.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\bin\Debug\netstandard2.1\uEssentialsOpenMod.dll
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\bin\Debug\netstandard2.1\uEssentialsOpenMod.pdb
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.dll
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\uEssentialsOpenMod.pdb
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\bin\Debug\netstandard2.1\ru\UEssentialsOpenMod.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\ru\UEssentialsOpenMod.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\uEssentials-OpenMod\obj\Debug\netstandard2.1\ru\UEssentialsOpenMod.resources.dll

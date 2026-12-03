@@ -1,0 +1,155 @@
+# LootableFurniture Configuration
+requireLockpickInHands: true
+
+# ID предметов-отмычек: 1353 - Stealy Wheely Automobiley (Car Lockpick), 441 - Bobby Pin (Шпилька)
+lockpickItemIds:
+  - 1353
+  - 441
+
+# Шанс поломки отмычки при взломе (0.15 = 15%)
+lockpickBreakChance: 0.15
+
+# Тратить ли отмычку сразу при успешном взломе
+consumeLockpickOnSuccess: false
+
+# Снижение прочности (качества) отмычки при взломе
+durabilityLossOnUse: 15
+
+# Время респавна мебели в секундах (повторное запирание и генерация лута)
+defaultRespawnSeconds: 600
+
+# Текстовые сообщения игрокам
+messageLocked: "🔒 Этот шкаф заперт! Возьмите отмычку в руки для взлома."
+messageUnlockSuccess: "🔓 Замок успешно взломан!"
+messageUnlockFail: "💥 Отмычка сломалась при попытке взлома!"
+messageAlreadyLooted: "Шкаф уже взломан."
+
+# Профили объектов мебели
+profiles:
+  - name: "Cabinets_and_Counters"
+    nameKeywords:
+      - "Cabinet"
+      - "Counter"
+      - "Cupboard"
+      - "Kitchen"
+    storageWidth: 4
+    storageHeight: 3
+    respawnSeconds: 600
+    minLootCount: 1
+    maxLootCount: 3
+    lootTable:
+      # Еда и бытовые предметы
+      - itemId: 13 # Canned Beans
+        minAmount: 1
+        maxAmount: 2
+        chance: 0.6
+      - itemId: 14 # Canned Soup
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.5
+      - itemId: 95 # Bandage
+        minAmount: 1
+        maxAmount: 2
+        chance: 0.4
+      - itemId: 441 # Bobby Pin
+        minAmount: 1
+        maxAmount: 3
+        chance: 0.3
+      - itemId: 1051 # $10 Dollar Bill
+        minAmount: 1
+        maxAmount: 2
+        chance: 0.25
+
+  - name: "Refrigerators"
+    nameKeywords:
+      - "Fridge"
+      - "Refrigerator"
+      - "Cooler"
+    storageWidth: 4
+    storageHeight: 4
+    respawnSeconds: 600
+    minLootCount: 2
+    maxLootCount: 4
+    lootTable:
+      - itemId: 462 # Milk Box
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.7
+      - itemId: 80 # Canned Cola
+        minAmount: 1
+        maxAmount: 2
+        chance: 0.6
+      - itemId: 463 # Orange Juice
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.5
+      - itemId: 471 # Cake
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.2
+      - itemId: 270 # Amber Pie
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.3
+
+  - name: "Dressers_and_Nightstands"
+    nameKeywords:
+      - "Dresser"
+      - "Nightstand"
+      - "Wardrobe"
+      - "Desk"
+      - "Table"
+    storageWidth: 4
+    storageHeight: 3
+    respawnSeconds: 600
+    minLootCount: 1
+    maxLootCount: 2
+    lootTable:
+      - itemId: 1052 # $20 Dollar Bill
+        minAmount: 1
+        maxAmount: 3
+        chance: 0.4
+      - itemId: 1053 # $50 Dollar Bill
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.15
+      - itemId: 97 # Colt Magazine
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.3
+      - itemId: 99 # Cobra Magazine
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.25
+      - itemId: 441 # Bobby Pin
+        minAmount: 1
+        maxAmount: 2
+        chance: 0.35
+
+  - name: "Washing_Machines"
+    nameKeywords:
+      - "Washer"
+      - "Dryer"
+      - "Laundry"
+    storageWidth: 3
+    storageHeight: 3
+    respawnSeconds: 600
+    minLootCount: 1
+    maxLootCount: 2
+    lootTable:
+      - itemId: 66 # Cloth
+        minAmount: 2
+        maxAmount: 4
+        chance: 0.8
+      - itemId: 1051 # $10 Dollar Bill
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.3
+      - itemId: 223 # Police Shirt
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.15
+      - itemId: 224 # Police Pants
+        minAmount: 1
+        maxAmount: 1
+        chance: 0.15

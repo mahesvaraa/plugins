@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\boss\bin\Release\netstandard2.1\MegaBoss.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\boss\bin\Release\netstandard2.1\MegaBoss.dll
+C:\Users\danil\Documents\unturned\WindSurf\boss\bin\Release\netstandard2.1\MegaBoss.pdb
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.dll
+C:\Users\danil\Documents\unturned\WindSurf\boss\obj\Release\netstandard2.1\MegaBoss.pdb

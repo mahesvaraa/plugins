@@ -1,0 +1,19 @@
+# Unturned Master Control Configuration
+
+# Security settings
+security:
+  roles:
+    admin:
+      - mastercontrol.*
+    moderator:
+      - mastercontrol.zombie.*
+      - mastercontrol.player.xp
+    vip:
+      - mastercontrol.menu
+    default:
+      - mastercontrol.help
+
+# Performance monitoring
+performance:
+  enabled: true
+  log_interval_ms: 60000

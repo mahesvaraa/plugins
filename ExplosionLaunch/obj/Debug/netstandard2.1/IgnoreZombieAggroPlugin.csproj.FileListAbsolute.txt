@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\bin\Debug\netstandard2.1\IgnoreZombieAggroPlugin.deps.json
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\bin\Debug\netstandard2.1\IgnoreZombieAggroPlugin.dll
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\bin\Debug\netstandard2.1\IgnoreZombieAggroPlugin.pdb
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.dll
+C:\Users\danil\Documents\unturned\IgnoreZombieAggro\obj\Debug\netstandard2.1\IgnoreZombieAggroPlugin.pdb

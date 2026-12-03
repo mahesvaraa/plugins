@@ -1,0 +1,8 @@
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\obj\Debug\netstandard2.1\KnockbackPlugin.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\obj\Debug\netstandard2.1\KnockbackPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\obj\Debug\netstandard2.1\KnockbackPlugin.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\bin\Debug\netstandard2.1\KnockbackPlugin.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\bin\Debug\netstandard2.1\KnockbackPlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\bin\Debug\netstandard2.1\KnockbackPlugin.pdb
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\obj\Debug\netstandard2.1\KnockbackPlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\KnockbackPlugin\obj\Debug\netstandard2.1\KnockbackPlugin.pdb

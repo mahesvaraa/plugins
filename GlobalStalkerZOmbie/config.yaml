@@ -1,0 +1,21 @@
+# GlobalStalkerZombie Configuration
+MovementSpeed: 6.0
+SpawnDistanceBehind: 20.0
+DefaultBound: 0
+ZombieSpeciality: "NORMAL"
+AlertIntervalSeconds: 0.5
+AutoTeleportDistance: 250.0
+AutoTeleportEnabled: true
+DebugLogging: true
+
+# Mega Boss & Minions (Boss Event)
+# Specialities: MEGA, BOSS_ALL, BOSS_MAGMA, BOSS_ELECTRIC, BOSS_FIRE, BOSS_NUCLEAR, BOSS_WIND
+BossSpeciality: "BOSS_ALL"
+BossHealth: 5000
+BossMovementSpeed: 5.5
+BossSpawnDistanceBehind: 25.0
+MinionCount: 4
+# Minion Specialities: NORMAL, SPRINTER, CRAWLER
+MinionSpeciality: "SPRINTER"
+MinionMovementSpeed: 7.0
+MinionSpawnRadius: 6.0

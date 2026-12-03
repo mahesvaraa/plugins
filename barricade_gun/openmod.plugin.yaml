@@ -1,0 +1,6 @@
+id: BarricadeGun
+name: BarricadeGun
+main: BarricadeGun.BarricadeGunPlugin
+version: 1.0.0
+author: Danil
+description: Allows weapons to shoot barricades (GLOO Cannon style from Prey)

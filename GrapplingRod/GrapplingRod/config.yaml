@@ -1,0 +1,21 @@
+# GrapplingRod Configuration
+# Launch speed (impulse) similar to Bounce Grenade
+LaunchSpeed: 50.0
+
+# Upward impulse when grappling to prevent dragging on ground
+UpwardImpulse: 10.0
+
+# Mass of the bobber for physics calculation
+BobberMass: 0.5
+
+# Extra force applied when throwing the bobber for better range
+ExtraBobberForce: 1000.0
+
+# List of item IDs that will act as a grappling hook
+# 503 is the default fishing rod
+AllowedItemIds:
+  - 503
+
+# List of item name substrings that will act as a grappling hook
+AllowedItemNames:
+  - "Grappling"

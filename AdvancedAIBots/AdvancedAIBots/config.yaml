@@ -1,0 +1,121 @@
+Profiles:
+  - id: "normal_soldier"
+    playerName: "Солдат"
+    maxHealth: 100
+    moveSpeed: 4.5
+    detectionRange: 100.0
+    attackRange: 80.0
+    attackDamage: 20.0
+    attackInterval: 1.0
+    waypointDistance: 1.5
+    pathUpdateInterval: 0.5
+    EnableZombieDefense: true
+    weapon:
+      itemID: 4 # Eaglefire
+      ammoID: 6 # Military Magazine
+      damageMultiplier: 1.0
+    tactical:
+      accuracy: 0.7
+      reactionTimeMs: 500
+    chaseParams:
+      stopDistance: 30.0
+      retreatDistance: 5.0
+      retreatSpeedMultiplier: 0.5
+      meleeStopDistance: 2.2
+      meleeRetreatDistance: 1.5
+      meleeRetreatSpeedMultiplier: 0.8
+      meleeSprintDistance: 5.0
+    zombieThreatRadius: 25.0
+    zombieRetreatSpeedMultiplier: 0.5
+    appearance:
+      face: -1
+      hair: -1
+      beard: -1
+      skinColor: "#FFFFFF"
+      hairColor: "#2D2D2D"
+      beardColor: "#2D2D2D"
+    clothing:
+      shirt: 122 # Forest Mil Shirt
+      pants: 123 # Forest Mil Pants
+      hat: 306 # Forest Mil Helmet
+      backpack: 253 # Alicepack
+      vest: 310 # Forest Mil Vest
+      mask: 0
+      glasses: 0
+    loot:
+      randomItemsCount: 3
+      possibleItems: [15, 95, 387, 388, 395, 403, 1129, 2, 81, 16] # Meds + some tools/food
+      inventorySize:
+        width: 12
+        height: 12
+    healing:
+      healthThreshold: 0.6
+      medicalItems: [15, 95, 394, 395, 403]
+
+  - id: "elite_soldier"
+    playerName: "Элитный Солдат"
+    maxHealth: 200
+    moveSpeed: 5.0
+    detectionRange: 150.0
+    attackRange: 120.0
+    attackDamage: 25.0
+    attackInterval: 0.8
+    waypointDistance: 1.5
+    pathUpdateInterval: 0.4
+    EnableZombieDefense: true
+    weapon:
+      itemID: 122 # Maplestrike
+      ammoID: 6 # Military Magazine
+      damageMultiplier: 1.2
+    tactical:
+      accuracy: 0.9
+      reactionTimeMs: 300
+    chaseParams:
+      stopDistance: 40.0
+      retreatDistance: 8.0
+      retreatSpeedMultiplier: 0.5
+      meleeStopDistance: 2.2
+      meleeRetreatDistance: 1.5
+      meleeRetreatSpeedMultiplier: 0.8
+      meleeSprintDistance: 5.0
+    zombieThreatRadius: 30.0
+    zombieRetreatSpeedMultiplier: 0.6
+    appearance:
+      face: -1
+      hair: -1
+      beard: -1
+      skinColor: "#FFFFFF"
+      hairColor: "#000000"
+      beardColor: "#000000"
+    clothing:
+      shirt: 1333 # Military Shirt
+      pants: 1334 # Military Pants
+      hat: 1335 # Military Helmet
+      backpack: 253
+      vest: 1336 # Military Vest
+      mask: 1272 # Balaclava
+      glasses: 334 # Military Nightvision
+    loot:
+      randomItemsCount: 5
+      possibleItems: [15, 95, 387, 388, 395, 403, 1129, 17, 300, 132] # Meds + elite gear
+      inventorySize:
+        width: 15
+        height: 15
+    healing:
+      healthThreshold: 0.7
+      medicalItems: [15, 95, 394, 395, 403]
+
+SpawnZones:
+  - profileId: "normal_soldier"
+    position:
+      x: 0
+      y: 0
+      z: 0
+      rotation: 0
+    maxBots: 3
+    spawnInterval: 60
+    radius: 50
+
+MaxBots: 10
+DebugLogging: false
+GroundOffset: 0.05

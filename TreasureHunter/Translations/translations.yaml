@@ -1,0 +1,4 @@
+treasure_found: "You found a hidden treasure!"
+digging_progress: "Digging... ({0}/{1})"
+near_treasure: "You feel something nearby..."
+direct_hit: "You hit something hard!"

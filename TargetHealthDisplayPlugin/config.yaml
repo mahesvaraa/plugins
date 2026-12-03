@@ -1,0 +1,17 @@
+# Target Health Display Plugin Configuration
+
+# UI Effect ID to display health information
+# Default: 148 (TestUIEffect)
+EffectId: 148
+
+# Delay in seconds before hiding the effect when target is no longer in sight
+# Default: 1.5
+HideDelay: 1.5
+
+# How often to check for targets in seconds
+# Default: 0.1 (10 times per second)
+UpdateInterval: 0.1
+
+# Maximum raycast distance for target detection
+# Default: 100
+MaxRayDistance: 100

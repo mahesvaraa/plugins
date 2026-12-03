@@ -1,0 +1,5 @@
+# UnturnedReplay Configuration
+RingBufferDurationSeconds: 15.0
+KillcamClipDurationSeconds: 10.0
+KillcamMaxDistance: 150.0
+AutoKillcamEnabled: true

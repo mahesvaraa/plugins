@@ -1,0 +1,6 @@
+id: HomingMissiles
+name: HomingMissiles
+version: 1.0.0
+description: "Advanced homing missiles plugin with 3D obstacle avoidance and target locking."
+authors:
+  - "Danil"

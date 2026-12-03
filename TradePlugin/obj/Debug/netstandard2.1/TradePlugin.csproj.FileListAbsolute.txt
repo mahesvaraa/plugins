@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\bin\Debug\netstandard2.1\TradePlugin.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\bin\Debug\netstandard2.1\TradePlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\bin\Debug\netstandard2.1\TradePlugin.pdb
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\TradePlugin\obj\Debug\netstandard2.1\TradePlugin.pdb

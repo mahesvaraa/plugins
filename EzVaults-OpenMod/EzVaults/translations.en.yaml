@@ -1,0 +1,7 @@
+translations:
+  NO_PERMISSION: "You don't have permission to any vault!"
+  VAULT_NO_PERMISSION: "You don't have permission to {0} vault!"
+  VAULT_NOT_FOUND: "Vault not found!"
+  VAULTS: "Vaults ({0}): {1}"
+  IN_VEHICLE: "Accessing Vault while in a vehicle is not allowed!"
+  DUPE: "Uh oh! Seems like your vault was not saved properly. Try punching with your hand, otherwise contact an Administrator!"

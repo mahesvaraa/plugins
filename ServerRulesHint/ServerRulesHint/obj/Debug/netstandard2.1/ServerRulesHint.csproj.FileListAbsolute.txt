@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\bin\Debug\netstandard2.1\ServerRulesHint.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\bin\Debug\netstandard2.1\ServerRulesHint.dll
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\bin\Debug\netstandard2.1\ServerRulesHint.pdb
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.dll
+C:\Users\danil\Documents\unturned\WindSurf\ServerRulesHint\ServerRulesHint\obj\Debug\netstandard2.1\ServerRulesHint.pdb

@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\bin\Debug\netstandard2.1\GuardedAirdrop.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\bin\Debug\netstandard2.1\GuardedAirdrop.dll
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\bin\Debug\netstandard2.1\GuardedAirdrop.pdb
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.dll
+C:\Users\danil\Documents\unturned\WindSurf\GuardedAirdrop\obj\Debug\netstandard2.1\GuardedAirdrop.pdb

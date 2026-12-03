@@ -1,0 +1,5 @@
+C:\Users\danil\Documents\unturned\WindSurf\animal\obj\Debug\netstandard2.1\AnimalControl.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\animal\obj\Debug\netstandard2.1\AnimalControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\animal\obj\Debug\netstandard2.1\AnimalControl.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\animal\obj\Debug\netstandard2.1\AnimalControl.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\animal\obj\Debug\netstandard2.1\AnimalControl.csproj.CoreCompileInputs.cache

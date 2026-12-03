@@ -1,0 +1,7 @@
+# Настройки мощности дистанционного управления
+motorForce: 15.0
+steerTorque: 5.0
+maxSpeed: 25.0
+maxControlDistance: 100.0
+consumeFuel: true
+fuelBurnRate: 1.0

@@ -1,0 +1,5 @@
+id: ZombieMutator
+name: ZombieMutator
+version: 1.0.0
+author: Danil
+description: Randomizes zombie appearance, scale, locomotion, and special abilities across the map.

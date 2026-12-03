@@ -1,0 +1,10 @@
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\bin\Debug\netstandard2.1\TargetHealthDisplayPlugin.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\bin\Debug\netstandard2.1\TargetHealthDisplayPlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\bin\Debug\netstandard2.1\TargetHealthDisplayPlugin.pdb
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.dll
+C:\Users\danil\Documents\unturned\WindSurf\obj\Debug\netstandard2.1\TargetHealthDisplayPlugin.pdb

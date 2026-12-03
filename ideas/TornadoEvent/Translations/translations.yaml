@@ -1,0 +1,6 @@
+tornado_spawned: "<color=red>[ВНИМАНИЕ]</color> На горизонте сформировался разрушительный торнадо! Ищите укрытие!"
+tornado_dissipated: "<color=green>[ИНФО]</color> Торнадо рассеялся и стих."
+tornado_already_active: "<color=yellow>[ОШИБКА]</color> Торнадо уже активен на карте!"
+tornado_stopped: "<color=green>[ИНФО]</color> Торнадо был принудительно остановлен."
+tornado_not_active: "<color=yellow>[ОШИБКА]</color> В данный момент активного торнадо нет."
+tornado_usage: "<color=yellow>[ИСПОЛЬЗОВАНИЕ]</color> /tornado <start [ID|GUID]> | <spawn [ID|GUID]> | <stop>"

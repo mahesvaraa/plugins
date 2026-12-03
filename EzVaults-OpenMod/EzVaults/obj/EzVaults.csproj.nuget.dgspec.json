@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\EzVaults-OpenMod\\EzVaults\\EzVaults.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\EzVaults-OpenMod\\EzVaults\\EzVaults.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\EzVaults-OpenMod\\EzVaults\\EzVaults.csproj",
+        "projectName": "EzVaults",
+        "projectPath": "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\EzVaults-OpenMod\\EzVaults\\EzVaults.csproj",
+        "packagesPath": "C:\\Users\\danil\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\danil\\Documents\\unturned\\WindSurf\\EzVaults-OpenMod\\EzVaults\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\danil\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "targetAlias": "net48",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.2, )",
+              "autoReferenced": true
+            },
+            "OpenMod.API": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "OpenMod.Core": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "OpenMod.Extensions.Games.Abstractions": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "OpenMod.Unturned": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.428\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

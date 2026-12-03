@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\bin\Debug\netstandard2.1\PurchaseZones.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\bin\Debug\netstandard2.1\PurchaseZones.dll
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\bin\Debug\netstandard2.1\PurchaseZones.pdb
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\bin\Debug\netstandard2.1\ru\PurchaseZones.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\ru\PurchaseZones.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\ru\PurchaseZones.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.dll
+C:\Users\danil\Documents\unturned\WindSurf\PurchaseZones\obj\Debug\netstandard2.1\PurchaseZones.pdb

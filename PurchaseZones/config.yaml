@@ -1,0 +1,16 @@
+CheckIntervalSeconds: 1.0
+Zones:
+  - Id: "military_shop"
+    Name: "Военный магазин"
+    Position: {x: 0, y: 0, z: 0}
+    Radius: 5.0
+    ItemId: 363 # Maplestrike
+    Cost: 100
+    UseExperience: true
+  - Id: "med_shop"
+    Name: "Аптека"
+    Position: {x: 100, y: 0, z: 100}
+    Radius: 3.0
+    ItemId: 15 # Medkit
+    Cost: 50
+    UseExperience: true

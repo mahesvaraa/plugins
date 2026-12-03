@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\bin\Debug\netstandard2.1\ArmorPlates.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\bin\Debug\netstandard2.1\ArmorPlates.dll
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\bin\Debug\netstandard2.1\ArmorPlates.pdb
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\bin\Debug\netstandard2.1\ru\ArmorPlates.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ru\ArmorPlates.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ru\ArmorPlates.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.dll
+C:\Users\danil\Documents\unturned\WindSurf\ArmorPlates\obj\Debug\netstandard2.1\ArmorPlates.pdb

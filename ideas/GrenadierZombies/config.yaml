@@ -1,0 +1,87 @@
+# GrenadierZombies Configuration
+enabled: true
+
+# Settings per zombie speciality
+# Supported types: ACID, NORMAL, SPRINTER, CRAWLER, FLANKER, BURNER, MEGA
+#
+# Supported animations (before throw):
+#   boulder = two-handed throw over head (Boulder_0)
+#   spit    = body swing throw (Acid_0)
+#   charge  = raising arm into the air (Electric_0)
+#   stomp   = jumping and slamming ground (Wind_0)
+#   breath  = roar / fire breath head recoil (Fire_0)
+#   attack  = hand swipe / punch (Attack_0)
+#   startle = alert / roar stance (Startle_0)
+#   stun    = recoil back holding head (Stun_0)
+#
+# Supported movementStyle:
+#   Default  = engine default
+#   Sprinter = full-speed sprint run (Move_5)
+#   Crawler  = crawling on the ground (Move_4)
+#   Walk_0   = classic lumbering walk
+#   Walk_1   = fast clumsy walk
+#   Walk_2   = aggressive walk with forward arms
+#   Walk_3   = limping walk
+zombieSettings:
+  ACID:
+    enabled: true
+    movementStyle: "Default"
+    movementSpeed: 0.0
+    chance: 1.0
+    cooldownSeconds: 6.0
+    minDistance: 3.0
+    maxDistance: 35.0
+    animation: "spit"
+    grenadeType: "Frag"
+    throwForce: 24.0
+    fuseSeconds: 1.6
+    trailEffectId: 12
+    trailEffectFrequency: 0.06
+    explosionEffectId: 45
+    explosionRadius: 7.0
+    playerDamage: 65.0
+    zombieDamage: 150.0
+    barricadeDamage: 250.0
+    vehicleDamage: 200.0
+
+  NORMAL:
+    enabled: true
+    movementStyle: "Default"
+    movementSpeed: 0.0
+    chance: 1.0
+    cooldownSeconds: 8.0
+    minDistance: 3.0
+    maxDistance: 30.0
+    animation: "boulder"
+    grenadeType: "Frag"
+    throwForce: 22.0
+    fuseSeconds: 1.8
+    trailEffectId: 12
+    trailEffectFrequency: 0.06
+    explosionEffectId: 45
+    explosionRadius: 6.0
+    playerDamage: 50.0
+    zombieDamage: 120.0
+    barricadeDamage: 200.0
+    vehicleDamage: 150.0
+
+  SPRINTER:
+    enabled: false
+    movementStyle: "Sprinter"
+    movementSpeed: 7.0
+    chance: 0.20
+    cooldownSeconds: 8.0
+    minDistance: 4.0
+    maxDistance: 20.0
+    animation: "attack"
+    grenadeType: "Impact"
+    throwForce: 26.0
+    fuseSeconds: 1.4
+    trailEffectId: 12
+    trailEffectFrequency: 0.06
+    explosionEffectId: 45
+    explosionRadius: 5.0
+    playerDamage: 45.0
+    zombieDamage: 100.0
+    barricadeDamage: 150.0
+    vehicleDamage: 100.0

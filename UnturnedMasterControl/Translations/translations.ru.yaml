@@ -1,0 +1,10 @@
+commands:
+  errors:
+    no_permission: "У вас нет прав для выполнения этой команды."
+    player_not_found: "Игрок не найден."
+    invalid_value: "Недопустимое значение для параметра {Parameter}."
+    invalid_parameter: "Параметр {Parameter} не существует."
+  success:
+    parameter_updated: "Параметр {Parameter} успешно обновлен до {Value}."
+    undo_performed: "Последнее действие успешно отменено."
+    configs_reloaded: "Конфигурации успешно перезагружены."

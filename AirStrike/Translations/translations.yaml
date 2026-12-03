@@ -1,0 +1,5 @@
+called: "Airstrike called at {Position}!"
+no_permission: "You don't have permission to call an airstrike!"
+cooldown: "You must wait {Seconds}s before calling another airstrike!"
+uses_left: "Airstrike called! {Uses} uses remaining on this device."
+broken: "The binocular has been destroyed after the final use!"

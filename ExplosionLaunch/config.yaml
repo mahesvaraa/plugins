@@ -1,0 +1,8 @@
+ExplosionLaunch:
+  PlayerForce: 18.0
+  VerticalBoost: 0.6
+  MaxVertical: 1.2
+  EnableForAllDamage: true
+  EnableForExplosions: true
+  EnableForBullets: true
+  EnableForMelee: true

@@ -1,0 +1,8 @@
+name: AirStrike
+version: 1.0.0
+loadAfter:
+  - OpenMod.Unturned
+permissions:
+  - id: airstrike.call
+    description: "Permission to call an airstrike using binoculars."
+    default_role: "admin"

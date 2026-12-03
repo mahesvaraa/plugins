@@ -1,0 +1,63 @@
+# Guarded Airdrop Plugin Configuration
+
+# Automatically start airdrop event periodically (in minutes). Set to 0 to disable auto-start.
+AutoStartIntervalMinutes: 30
+
+# Time while airdrop crate is locked and Horde Beacons are active (in seconds)
+LockedDurationSeconds: 300
+
+# Time players have to loot the crate after unlock before it disappears (in seconds)
+LootDurationSeconds: 300
+
+# Number of Horde Beacons that need to be cleared (killed) to unlock early
+RequiredBeaconsCount: 2
+
+# Broadcast reminder intervals (in seconds)
+TimerBroadcastIntervalSeconds: 60
+
+# Horde Beacon item id (default 1194)
+BeaconItemId: 1194
+
+# Airdrop crate barricade id (default 1374)
+CrateBarricadeId: 1374
+
+# Airdrop plane speed (default 128.0)
+PlaneSpeed: 128.0
+
+# Number of Mega Zombies to spawn around the beacon on each wave
+MegaZombiesPerBeacon: 2
+
+# Custom loot table (if empty or UseCustomLoot is false, uses default game airdrop cargo spawn tables)
+UseCustomLoot: false
+CustomLootMinItems: 6
+CustomLootMaxItems: 12
+CustomLootTable:
+  - ItemId: 363 # Maplestrike
+    Chance: 0.8
+    MinAmount: 1
+    MaxAmount: 1
+  - ItemId: 17 # Military Drum
+    Chance: 0.9
+    MinAmount: 1
+    MaxAmount: 2
+  - ItemId: 297 # Grizzly
+    Chance: 0.3
+    MinAmount: 1
+    MaxAmount: 1
+  - ItemId: 298 # Grizzly Mag
+    Chance: 0.5
+    MinAmount: 1
+    MaxAmount: 2
+  - ItemId: 1128 # Alien/Shadowstalker
+    Chance: 0.15
+    MinAmount: 1
+    MaxAmount: 1
+  - ItemId: 254 # Grenade
+    Chance: 0.7
+    MinAmount: 2
+    MaxAmount: 4
+  - ItemId: 15 # Medkit
+    Chance: 0.9
+    MinAmount: 2
+    MaxAmount: 5
+

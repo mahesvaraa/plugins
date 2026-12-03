@@ -1,0 +1,4 @@
+messages:
+  no_plates: "У вас нет бронепластин (Metal Scrap)!"
+  armor_replenished: "Броня пополнена! Текущий уровень: {Amount}%"
+  armor_full: "Ваша броня уже полная!"

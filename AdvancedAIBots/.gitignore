@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+.serena/
+.reflog
+*.tmp
+*.log
+.temp*
+AdvancedAIBots/bin/
+AdvancedAIBots/obj/

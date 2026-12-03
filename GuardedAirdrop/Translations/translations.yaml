@@ -1,0 +1,13 @@
+airdrop_incoming: "<color=red>[Guarded Airdrop]</color> Самолет с военным грузом направляется в район <color=yellow>{0}</color>! Приготовьтесь к бою!"
+airdrop_landed_locked: "<color=red>[Guarded Airdrop]</color> Груз приземлился в <color=yellow>{0}</color>! Ящик заблокирован. Активирован Horde Beacon! Удерживайте оборону или победите зомби ({1} маяков)!"
+airdrop_beacon_cleared: "<color=yellow>[Guarded Airdrop]</color> Очередной Horde Beacon уничтожен! Осталось маяков для взлома: <color=green>{0}</color>!"
+airdrop_status_locked: "<color=yellow>[Guarded Airdrop]</color> Груз в <color=yellow>{0}</color> заблокирован еще <color=orange>{1} сек</color> (или уничтожьте еще {2} маяков)!"
+airdrop_unlocked: "<color=green>[Guarded Airdrop]</color> Защита ящика в <color=yellow>{0}</color> снята! У вас есть <color=orange>{1} сек</color>, чтобы забрать лут!"
+airdrop_status_looting: "<color=green>[Guarded Airdrop]</color> Ящик в <color=yellow>{0}</color> открыт! До самоуничтожения осталось: <color=orange>{1} сек</color>!"
+airdrop_expired: "<color=red>[Guarded Airdrop]</color> Время вышло! Груз в <color=yellow>{0}</color> самоуничтожился."
+crate_locked_interact: "<color=red>[Guarded Airdrop]</color> Ящик заблокирован защитным силовым полем! Сдерживайте орду зомби!"
+command_started: "<color=green>[Guarded Airdrop]</color> Событие успешно запущено!"
+command_already_running: "<color=red>[Guarded Airdrop]</color> Событие Guarded Airdrop уже активно!"
+command_no_road_found: "<color=red>[Guarded Airdrop]</color> Не удалось найти подходящую дорогу в городах карты."
+command_force_stopped: "<color=yellow>[Guarded Airdrop]</color> Событие Guarded Airdrop принудительно остановлено."
+

@@ -1,0 +1,67 @@
+# Tornado Event Configuration
+
+# Duration of tornado in seconds before dissipating
+durationSeconds: 180.0
+
+# Speed at which tornado travels across the map (m/s)
+moveSpeed: 4.5
+
+# Outer attraction radius in meters
+radius: 28.0
+
+# Height of the tornado cone in meters
+height: 35.0
+
+# Attraction force pulling towards center
+pullStrength: 20.0
+
+# Upward lifting force
+upwardForce: 15.0
+
+# Damage dealt per second when close to center (< 8m)
+damagePerSecond: 20.0
+
+# Particle spawn ticks per second (keep around 5-12 to avoid network spam)
+particleSpawnRateHz: 10.0
+
+# Number of spiral points spawned per particle tick
+particlesPerTick: 3
+
+# Auto start interval in minutes (0 = disabled)
+autoStartIntervalMinutes: 45
+
+# Whether tornado throws and lifts vehicles
+throwVehicles: true
+
+# Whether tornado can cause bleeding and bone fractures to players
+causeBleedingAndFractures: true
+
+# List of effects to spawn with weighted probability, scale and location
+effects:
+  # Base body of tornado: smoke grenade smoke
+  - effectId: 34
+    weight: 50.0
+    minScale: 1.2
+    maxScale: 2.5
+    groundOnly: false
+
+  # Dust and sand particles
+  - effectId: 134
+    weight: 25.0
+    minScale: 1.0
+    maxScale: 2.0
+    groundOnly: false
+
+  # Foliage / flying leaves / debris
+  - effectId: 15
+    weight: 15.0
+    minScale: 1.0
+    maxScale: 1.8
+    groundOnly: false
+
+  # Small explosive debris / sparks / destruction bursts
+  - effectId: 19
+    weight: 10.0
+    minScale: 0.8
+    maxScale: 1.4
+    groundOnly: false

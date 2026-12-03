@@ -1,0 +1,56 @@
+# MegaPunch Configuration
+enabled: true
+
+# Permission required to use mega punch (leave empty for everyone)
+permission: ""
+
+# Default ability: None, Boulder, Acid, Spark, Stomp
+defaultAbility: "Boulder"
+
+# Cooldown between ability punches in seconds
+cooldownSeconds: 2.0
+
+# Stamina cost per punch (0 to 100)
+staminaCost: 20
+
+# Launch force of the projectile (vanilla mega zombie uses 1500)
+throwForce: 1500.0
+
+# Scale of the spawned projectile (vanilla mega zombie uses 1.75)
+boulderScale: 1.75
+
+# Time in seconds before unexploded projectile is destroyed
+boulderLifetime: 8.0
+
+# Whether abilities can only be cast with empty hands
+requireEmptyHands: true
+
+# --- Damage Settings ---
+
+# Boulder Damage
+boulderRadius: 5.0
+boulderPlayerDamage: 65.0
+boulderZombieDamage: 180.0
+boulderBarricadeDamage: 250.0
+boulderVehicleDamage: 200.0
+
+# Acid Damage
+acidRadius: 4.0
+acidPlayerDamage: 35.0
+acidZombieDamage: 90.0
+acidBarricadeDamage: 50.0
+acidVehicleDamage: 50.0
+
+# Spark (Lightning) Damage
+sparkRadius: 5.0
+sparkPlayerDamage: 45.0
+sparkZombieDamage: 140.0
+sparkBarricadeDamage: 100.0
+sparkVehicleDamage: 250.0
+
+# Stomp Damage
+stompRadius: 10.0
+stompPlayerDamage: 55.0
+stompZombieDamage: 160.0
+stompBarricadeDamage: 400.0
+stompVehicleDamage: 250.0

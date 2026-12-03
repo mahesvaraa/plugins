@@ -1,0 +1,7 @@
+commands:
+  errors:
+    no_permission: "You do not have permission to execute this command."
+    player_not_found: "Player not found."
+    invalid_value: "Invalid value for parameter {Parameter}."
+  success:
+    parameter_updated: "Parameter {Parameter} successfully updated to {Value}."

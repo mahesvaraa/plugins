@@ -1,0 +1,15 @@
+GUID e39f826a93be46e38f0a6f8e77a28461
+Type Effect
+ID 35000
+
+// Версия бандла и привязка к рантайм-шейдерам игры (предотвращает розовый экран)
+Asset_Bundle_Version 3
+Enable_Shader_Consolidation
+
+// Фиксируем статический эффект и отключаем вращение
+Static
+Lifetime 0
+Randomize_Rotation false
+
+// Дистанция репликации
+Relevant_Distance 4096

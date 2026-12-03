@@ -1,0 +1,24 @@
+            foreach (var client in Provider.clients)
+            {
+                if (client == null || client.player == null || client.player == m_Player || client.player.life.isDead) continue;
+                
+                // Не атакуем членов своей группы (ботов того же типа)
+                if (client.player.quests.isMemberOfSameGroupAs(m_Player)) continue;
+
+                float distance = Vector3.Distance(transform.position, client.player.transform.position);
+                
+                // Исправляем логику: проверяем дистанцию ДО проверки видимости
+                if (distance < closestDistance)
+                {
+                    // Для ПЕРВИЧНОГО обнаружения обязательна прямая видимость
+                    Vector3 targetPos = client.player.look != null ? client.player.look.aim.position : client.player.transform.position + Vector3.up * 1.5f;
+                    if (HasLineOfSight(targetPos))
+                    {
+                        closestDistance = distance;
+                        closestPlayer = client.player;
+                    }
+                }
+            }
+
+            m_Target = closestPlayer;
+        }

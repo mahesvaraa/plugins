@@ -1,0 +1,5 @@
+C:\Users\danil\Documents\unturned\WindSurf\ideas\VendingMachineShop\obj\Debug\netstandard2.1\VendingMachineShop.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\VendingMachineShop\obj\Debug\netstandard2.1\VendingMachineShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\ideas\VendingMachineShop\obj\Debug\netstandard2.1\VendingMachineShop.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\ideas\VendingMachineShop\obj\Debug\netstandard2.1\VendingMachineShop.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\ideas\VendingMachineShop\obj\Debug\netstandard2.1\VendingMachineShop.csproj.CoreCompileInputs.cache

@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\bin\Debug\netstandard2.1\AirStrike.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\bin\Debug\netstandard2.1\AirStrike.dll
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\bin\Debug\netstandard2.1\AirStrike.pdb
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.dll
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\AirStrike.pdb
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\bin\Debug\netstandard2.1\ru\AirStrike.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\ru\AirStrike.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\AirStrike\obj\Debug\netstandard2.1\ru\AirStrike.resources.dll

@@ -1,0 +1,483 @@
+ALL_REPAIRED: All of your items have been repaired.
+ALREADY_FROZEN: This player is already frozen.
+AMMO_FAILED: <color=red>Failed</color> to spawn a magazine for the gun you are holding!
+AMMO_NOT_GUN: You not holding a gun!
+AMMO_SUCCESS: 'Giving you <color=yellow>{0}</color> of " <color=yellow>{1}</color>" ID: <color=yellow>{2}</color>'
+ANYONE_ONLINE: There are no players online.
+BACK_NO_PREVIOUS: No previous position found to return to.
+BACK_SUCCESS: You have been returned to your previous position.
+ALREADY_WAITING: You are already waiting for a teleport!
+ECONOMY_NOT_AVAILABLE: Economy is not available on this server.
+EXPERIENCE_GIVEN_SELF: You received <color=yellow>{0}</color> experience.
+INVENTORY_CLEARED: Your inventory has been cleared.
+INVENTORY_CLEARED_ALL: All players' inventories have been cleared.
+INVENTORY_CLEARED_PLAYER: You have cleared <color=yellow>{0}</color>'s inventory.
+KIT_GIVEN: You received the kit '<color=yellow>{0}</color>'.
+WARPS_NONE: There are no warps available.
+WARPS_LIST: 'Available warps: <color=yellow>{0}</color>'
+ASCENDED: You ascended <color=yellow>{0}</color> 'meters'
+ASCEND_NOTHING_ABOVE: There is nothing above you to teleport to. Use <color=cyan>/ascend</color> <amount> to specify a bigger height.
+ATTACHMENT_FAIL: <color=red>Failed</color> to add attachment! Make sure you are holding a gun.
+ATTACHMENT_NOT_FOUND: Attachment '<color=yellow>{0}</color>' not found.
+ATTACHMENT_SUCCESS: <color=green>Success</color>fully added attachment <color=yellow>{0}</color> (<color=yellow>{1}</color>) to your weapon.
+AUTO_REFUEL_DISABLED: Auto-Refuel <color=red>disabled</color>!
+AUTO_REFUEL_ENABLED: Auto-Refuel <color=green>enabled</color>!
+AUTO_RELOAD_DISABLED: Auto-Reload <color=red>disabled</color>!
+AUTO_RELOAD_ENABLED: Auto-Reload <color=green>enabled</color>!
+AUTO_REPAIR_DISABLED: Auto-Repair <color=red>disabled</color>!
+AUTO_REPAIR_ENABLED: Auto-Repair <color=green>enabled</color>!
+BARRICADE_REMOVED: Barricade removed <color=green>success</color>fully.
+AutoAnnouncer_Message1: Welcome to our server!
+AutoAnnouncer_Message2: Use <color=cyan>/help</color> to see available commands.
+BLACKLISTED_ITEM: Item <color=yellow>{0}</color> (<color=yellow>{1}</color>) is blacklisted and cannot be given.
+BLACKLISTED_ITEM_CRAFT: Item <color=yellow>{0}</color> (<color=yellow>{1}</color>) is blacklisted and cannot be crafted.
+BLACKLISTED_ITEM_USE: Item <color=yellow>{0}</color> (<color=yellow>{1}</color>) is blacklisted and cannot be used.
+BLACKLISTED_ITEM_PICKUP: Item <color=yellow>{0}</color> (<color=yellow>{1}</color>) is blacklisted and cannot be picked up.
+AUTO_CLOSE_DOOR_ENABLED: Auto-close door <color=green>enabled</color>.
+BLACKLISTED_VEHICLE: You can't spawn '<color=yellow>{0}</color>' because is blacklisted.
+BOOM_SUCCESS: <color=green>Success</color>fully created explosion(s)!
+CANNOT_TELEPORT_DRIVING: You cannot teleport while being in a vehicle.
+CHAT_ANTI_SPAM: Antispam is active; wait to chat again.
+CHATCOLOR_SUCCESS: Chat color changed to <color=yellow>{0}</color>.
+CHATCOLOR_INVALID: 'Invalid color format. Use HEX (e.g., #FF0000) or R G B (e.g., 255 0 0).'
+CHATCOLOR_RESET: Chat color reset.
+CLEARED_EMPTY_VEHICLES: <color=green>Success</color>fully cleared <color=yellow>{0}</color> empty vehicles!
+CLEARED_ITEMS: <color=green>Success</color>fully cleared <color=yellow>{0}</color> items!
+CLEARED_ZOMBIES: <color=green>Success</color>fully cleared <color=yellow>{0}</color> zombies!
+CLEARED_BARRICADES: <color=green>Success</color>fully cleared <color=yellow>{0}</color> barricades!
+CLEARED_STRUCTURES: <color=green>Success</color>fully cleared <color=yellow>{0}</color> structures!
+CLEAR_HELP: 'Clear usage: <color=cyan>/clear</color> <flags> [distance]. Flags: -i (items), -ev (empty vehicles), -z (zombies), -b (barricades), -s (structures), -a (all)'
+CLEAR_USAGE_CONSOLE: This command cannot clear empty vehicles, zombies, barricades, or structures from console. Please specify a distance for items.
+CLEAR_VEHICLES: All vehicles were removed!
+COMMAND_ERROR_OCURRED: An error occurred while executing this command. Please contact an admin!
+COMMAND_ERROR_OCURRED_ADMIN: An error occurred while executing this command. Check the console for more information.
+COMMAND_NO_MONEY: You must have at least (<color=yellow>{0}</color><color=yellow>{1}</color>) to use this command.
+COMMAND_NO_PERMISSION: You don't have access to this command.
+NO_PERMISSION: 'You do not have permission to use this command: <color=yellow>{0}</color>'
+COMMAND_NO_PERMISSION_WITH_PERM: 'You don''t have access to this command (Permission: <color=yellow>{0}</color>).'
+COMMAND_PAID: You have paid (<color=yellow>{0}</color><color=yellow>{1}</color>) for using this command.
+CONSOLE_CANNOT_EXECUTE: This command can't be executed from the console.
+CREATED_KIT: You created a new kit named '<color=yellow>{0}</color>'!
+COMMAND_COOLDOWN: You must wait <color=yellow>{0}</color> to use this command again.
+DAY: day
+DAYS: days
+DEATH_ANIMAL: <color=yellow>{0}</color> has been mauled by a animal!
+DEATH_ARENA: <color=yellow>{0}</color> has been killed in the arena!
+DEATH_BLEEDING: <color=yellow>{0}</color> has bled to death!
+DEATH_BONES: <color=yellow>{0}</color> has died from an impact!
+DEATH_BREATH: <color=yellow>{0}</color> has suffocated to death!
+DEATH_BURNING: <color=yellow>{0}</color> has burned to death!
+DEATH_FOOD: <color=yellow>{0}</color> has starved to death!
+DEATH_FREEZING: <color=yellow>{0}</color> has frozen to death!
+DEATH_GRENADE: <color=yellow>{0}</color> has been blown up by a grenade!
+DEATH_GUN: <color=yellow>{0}</color> has been shot in the <color=yellow>{1}</color> by <color=yellow>{2}</color>!
+DEATH_INFECTION: <color=yellow>{0}</color> has died from infection!
+DEATH_KILL: <color=yellow>{0}</color> was killed.
+DEATH_LANDMINE: <color=yellow>{0}</color> has been blown up by a landmine!
+DEATH_MELEE: <color=yellow>{0}</color> has been stabbed in the <color=yellow>{1}</color> by <color=yellow>{2}</color>!
+DEATH_PUNCH: <color=yellow>{0}</color> has been punched in the <color=yellow>{1}</color> by <color=yellow>{2}</color>!
+DEATH_ROADKILL: <color=yellow>{0}</color> ran over <color=yellow>{1}</color>
+DEATH_SHRED: <color=yellow>{0}</color> has been shredded to bits!
+DEATH_SUICIDE: <color=yellow>{0}</color> has killed themselves!
+DEATH_VEHICLE: <color=yellow>{0}</color> has been blown up by a vehicle!
+DEATH_WATER: <color=yellow>{0}</color> has died from dehydration!
+DEATH_ZOMBIE: <color=yellow>{0}</color> has been mauled by a zombie!
+DEATH_MISSILE: <color=yellow>{0}</color> has been killed by a missile!
+DEATH_CHARGE: <color=yellow>{0}</color> has been blown up by a charge!
+DEATH_SPLASH: <color=yellow>{0}</color> has been killed by splash!
+DEATH_SENTRY: <color=yellow>{0}</color> was gunned down by a sentry!
+DEATH_ACID: <color=yellow>{0}</color> has died in a pool of acid!
+DEATH_BOULDER: <color=yellow>{0}</color> was crushed by a rock!
+DEATH_BURNER: <color=yellow>{0}</color> has burned to a crisp!
+DEATH_SPIT: <color=yellow>{0}</color> was killed by a spitter!
+DEATH_SPARK: <color=yellow>{0}</color> has died in a bolt of lightning!
+DELETED_KIT: You deleted the '<color=yellow>{0}</color>' kit.
+MUTE_SUCCESS: 'Player <color=yellow>{0}</color> has been muted for <color=yellow>{1}</color>. Reason: <color=yellow>{2}</color>'
+MUTE_NOTIFICATION: 'You have been muted for <color=yellow>{0}</color>. Reason: <color=yellow>{1}</color>'
+MUTED_MESSAGE: 'You are muted! Remaining time: <color=yellow>{0}</color>. Reason: <color=yellow>{1}</color>'
+UNMUTE_SUCCESS: Player <color=yellow>{0}</color> has been unmuted.
+UNMUTE_NOTIFICATION: You have been unmuted.
+ARREST_ARRESTED: You arrested <color=yellow>{0}</color>.
+ARREST_RELEASED: You released <color=yellow>{0}</color>.
+ARREST_VICTIM_ARRESTED: You have been arrested by <color=yellow>{0}</color>.
+ARREST_VICTIM_RELEASED: You have been released by <color=yellow>{0}</color>.
+ARREST_CANNOT_ARREST_SELF: You cannot arrest yourself.
+RESERVED_SLOTS_FULL: Server is full. Remaining slots are reserved.
+AUTOSHUTDOWN_WARNING: Attention! The server will restart in <color=yellow>{0}</color>.
+WEATHER_CHANGED: Weather changed to <color=yellow>{0}</color>.
+WEATHER_CLEARED: Weather cleared.
+WEATHER_NOT_FOUND: Weather '<color=yellow>{0}</color>' not found.
+WEATHER_NOT_FOUND_LIST: 'Weather ''<color=yellow>{0}</color>'' not found. Available types on this map: <color=yellow>{1}</color>'
+INVENTORY_SAVED: Inventory saved to slot '<color=yellow>{0}</color>'.
+INVENTORY_LOADED: Inventory from slot '<color=yellow>{0}</color>' <color=green>success</color>fully loaded.
+INVENTORY_NOT_FOUND: Saved inventory in slot '<color=yellow>{0}</color>' not found.
+INVENTORY_SLOTS: 'Your saved slots: <color=yellow>{0}</color>'
+INVENTORY_NO_SLOTS: You have no saved inventory slots.
+DESCENDED: You descended <color=yellow>{0}</color> 'meters'
+DESCEND_NOTHING_BELOW: There is nothing below you to teleport to. Use <color=cyan>/descend</color> <amount> to specify a bigger height.
+SUICIDE_MESSAGE: You have committed suicide.
+DESTROY_INVALID: The object that you are looking at is not a barricade nor a structure.
+DOOR_INVALID: The object that you are looking at is not a door.
+DOOR_TOGGLED: Door <color=yellow>{0}</color>.
+DROPKIT_LOCATION: 'Dropped kit ''<color=yellow>{0}</color>'' at (x: {1:0.00}, y: {2:0.00}, z: {3:0.00})'
+DROPKIT_PLAYER: Dropped kit '<color=yellow>{0}</color>' at '<color=yellow>{1}</color>' position.
+DROPKIT_SENDER: Dropped kit '<color=yellow>{0}</color>' at your position.
+vault:opened: Virtual vault opened.
+baseinfo:not_found: No structures or barricades found in this area.
+baseinfo:header: '--- Base Info (Radius: {Radius}m) ---'
+baseinfo:structures: 'Structures: {Count}'
+baseinfo:barricades: 'Barricades: {Count}'
+baseinfo:health: 'Overall Health: {Percent:F1}% ({Current:F0}/{Max:F0})'
+repairbase:no_damaged: No damaged structures or barricades found nearby.
+repairbase:out_of_resources: You ran out of {ItemName}.
+repairbase:success: <color=green>Success</color>fully repaired {Count} structures<color=cyan>/barricades</color>.
+baselog:not_found: No recent logs found in this area.
+baselog:header: 'Found {Count} recent logs:'
+baselog:entry: '[{Timestamp}] {PlayerName}: {Action}'
+lastdeath:not_found: No death recorded for this session.
+lastdeath:marker_name: Last Death
+lastdeath:success: Map marker set to your last death location.
+near:not_found: No locations found on this map.
+near:header: 'Nearest locations:'
+near:entry: '- {Name}: {Distance:F0}m'
+effect:invalid_id: Invalid effect ID.
+effect:not_found: Effect with ID {Id} not found.
+effect:success: Effect {Id} spawned.
+vstore:no_vehicle: You don't have any stored vehicles and you are not in one.
+vstore:list_header: 'Stored vehicles:'
+vstore:list_entry: '{Index}. {Name} (Stored: {Date})'
+vstore:list_footer: Use <color=cyan>/vretrieve</color> <number> to get one back.
+vstore:not_driver: You must be the driver to store the vehicle.
+vstore:limit_reached: You can only store up to {Max} vehicles.
+vstore:success: Vehicle {Name} stored <color=green>success</color>fully.
+vretrieve:spawn_failed: <color=red>Failed</color> to spawn vehicle. Make sure there is enough space.
+common:player_only: Эта команда может быть выполнена только игроком.
+vretrieve:success: Транспорт {Name} <color=green>успешно</color> получен.
+inspect:player_not_found: Игрок '{Name}' не найден.
+inspect:header: '--- Инспекция {Name} ---'
+inspect:skills_header: 'Навыки:'
+inspect:stats: 'Здоровье: {Health}%, Еда: {Food}%, Вода: {Water}%'
+inspect:equipped_header: 'Экипировано:'
+inspect:holding: '- В руках: {Item}'
+inspect:pants: '- Штаны: {Id}'
+inspect:shirt: '- Рубашка: {Id}'
+inspect:backpack: '- Рюкзак: {Id}'
+inspect:vest: '- Жилет: {Id}'
+inspect:hat: '- Головной убор: {Id}'
+inspect:mask: '- Маска: {Id}'
+inspect:glasses: '- Очки: {Id}'
+audit:player_not_found: Игрок '{Name}' не найден.
+audit:no_history: История действий для {Name} не найдена.
+audit:header: '--- История действий {Name} ---'
+dump:no_storage: Поблизости (10м) <color=red>не найдено</color> хранилищ.
+dump:no_permission: У вас нет прав на использование этого хранилища.
+dump:success: Перемещено {Count} предметов в {Storage}.
+dump:failed: Не удалось переместить предметы (возможно, хранилище заполнено).
+airdrop:player_only: Вы должны быть игроком, чтобы использовать 'here'.
+airdrop:no_nodes: На этой карте <color=red>не найдено</color> узлов для аирдропа.
+airdrop:no_spawn_table: Не удалось найти подходящую таблицу спавна для аирдропа.
+airdrop:success: Аирдроп вызван в координаты {X:F0}, {Z:F0}.
+drop:no_item: You are not holding any item.
+drop:not_found: Could not find the item in your inventory.
+drop:success: Dropped {ItemName}.
+sort:success: Inventory sorted.
+trash:opened: Trash bin opened. Anything left here when closed will be destroyed.
+EMPTY_HANDS: You are not holding an item.
+EVERYONE: everyone
+EXPERIENCE_GIVEN: You have given <color=yellow>{0}</color> levels of experience to <color=yellow>{1}</color>.
+EXPERIENCE_LOST: You lost <color=yellow>{0}</color> levels of experience.
+EXPERIENCE_RECEIVED: You have received <color=yellow>{0}</color> levels of experience.
+EXPERIENCE_TAKE: You have taken <color=yellow>{0}</color> levels of experience from <color=yellow>{1}</color>.
+REPUTATION_GIVEN: You have given <color=yellow>{0}</color> levels of reputation to <color=yellow>{1}</color>.
+REPUTATION_LOST: You lost <color=yellow>{0}</color> levels of reputation.
+REPUTATION_RECEIVED: You have received <color=yellow>{0}</color> levels of reputation.
+REPUTATION_TAKE: You have taken <color=yellow>{0}</color> levels of reputation from <color=yellow>{1}</color>.
+REPUTATION_GIVEN_EVERYONE: You have given <color=yellow>{0}</color> levels of reputation to everyone.
+REPUTATION_TAKE_EVERYONE: You have taken <color=yellow>{0}</color> levels of reputation from everyone.
+WILD_INVENTORY_CLEARED: Your inventory has been cleared before teleportation.
+WILD_TELEPORTED: You have been teleported to a random location.
+WILD_FAILED_FIND_SPOT: <color=red>Failed</color> to find a suitable teleport location.
+FAILED_FIND_PLACE_OR_PLAYER: Could not find place or player named '<color=yellow>{0}</color>'.
+FREECAM_OFF: Freecam <color=red>disabled</color>!
+FREECAM_ON: Freecam <color=green>enabled</color>!
+FROZEN_ALL: You froze all players!
+FROZEN_PLAYER: You were frozen by <color=yellow>{0}</color>!
+FROZEN_TARGET: You have been frozen!
+FROZEN_SENDER: Player <color=yellow>{0}</color> has been frozen!
+FLY_DISABLED: Fly mode <color=red>disabled</color>!
+FLY_DISABLED_OTHER: Fly mode <color=red>disabled</color> for <color=yellow>{0}</color>!
+FLY_ENABLED: Fly mode <color=green>enabled</color>!
+FLY_ENABLED_OTHER: Fly mode <color=green>enabled</color> for <color=yellow>{0}</color>!
+COMMAND_ITEM_USAGE: 'Usage: <color=cyan>/item</color> [item] [<amount>] OR <color=cyan>/item</color> [player|all] [item] [<amount>]'
+GIVEN_ITEM: You gave <color=yellow>{0}</color>x <color=yellow>{1}</color> (<color=yellow>{2}</color>) to '<color=yellow>{3}</color>'!
+GIVEN_ITEM_ALL: You gave <color=yellow>{0}</color>x <color=yellow>{1}</color> (<color=yellow>{2}</color>) to all players!
+GIVEN_VEHICLE: You gave a <color=yellow>{0}</color> (<color=yellow>{1}</color>) to '<color=yellow>{2}</color>'
+GIVEN_VEHICLE_ALL: You gave a <color=yellow>{0}</color> (<color=yellow>{1}</color>) to all players.
+GRAVITY_CHANGED: Your gravity has changed to <color=yellow>{0}</color>!
+HOUR: hour
+HOURS: hours
+INVALID_BOOLEAN: Invalid value '<color=yellow>{0}</color>'. Expected 'true' or 'false'.
+INVALID_COORDS: Invalid coordinates (<color=yellow>{0}</color>, <color=yellow>{1}</color>, <color=yellow>{2}</color>)!
+INVALID_ITEM_ID: Invalid item id '<color=yellow>{0}</color>'.
+INVALID_ITEM_ID_NAME: Invalid item id<color=cyan>/name</color> '<color=yellow>{0}</color>'.
+INVALID_NUMBER: Invalid number '<color=yellow>{0}</color>'.
+INVALID_SKILL: 'Invalid skill: <color=yellow>{0}</color>'
+INVALID_STEAMID: SteamID '<color=yellow>{0}</color>' isn't valid!
+INVALID_VEHICLE_ID: Invalid vehicle id<color=cyan>/name</color> '<color=yellow>{0}</color>'.
+INVENTORY_FULL: Your inventory is full; dropping items on ground.
+ITEM_LIMIT: You cannot spawn more than <color=yellow>{0}</color> items at once time.
+ITEM_NOT_FOUND: 'Item not found: <color=yellow>{0}</color>'
+JUMP_CHANGED: Your jump height has changed to <color=yellow>{0}</color>!
+JUMPMODE_ENABLED: Jump mode enabled! Max jumps: <color=yellow>{0}</color>
+JUMPMODE_DISABLED: Jump mode disabled.
+JUMP_NO_POSITION: No position found, try to increase distance using <color=cyan>/jump</color> <distance>.
+JUMPED: 'You jumped to (x: {0:0.00}, y: {1:0.00}, z: {2:0.00}).'
+KICK_NO_SPECIFIED_REASON: None Specified
+KICKED_ALL: Kicked <color=yellow>{0}</color> players!
+KILL_ALL: You killed everyone!
+KILL_PLAYER: You killed <color=yellow>{0}</color>!
+KILLED_ANIMALS: Killed <color=yellow>{0}</color> animals.
+KILLED_ZOMBIES: Killed <color=yellow>{0}</color> zombies.
+KIT_ALREADY_EXIST: There is already a kit named '<color=yellow>{0}</color>'.
+KIT_COOLDOWN: You must wait <color=yellow>{0}</color> to use this kit again.
+KIT_GIVEN_RECEIVER: You received kit '<color=yellow>{0}</color>'!
+KIT_GIVEN_SENDER: Kit '<color=yellow>{0}</color>' given to <color=yellow>{1}</color>!
+KIT_GIVEN_SENDER_ALL: Kit '<color=yellow>{0}</color>' given to everyone!
+KIT_GLOBAL_COOLDOWN: You must wait <color=yellow>{0}</color> to use another kit again.
+KIT_LIST: 'Available kits: <color=yellow>{0}</color>'
+KIT_NO_MONEY: You must have at least (<color=yellow>{0}</color><color=yellow>{1}</color>) to use this kit.
+KIT_NO_PERMISSION: You don't have access to this kit.
+KIT_NONE: You don't have access to any kit.
+KIT_NONE_DEFINED: There are not kits defined.
+KIT_NOT_EXIST: Kit '<color=yellow>{0}</color>' does not exist. Use <color=cyan>/kits</color> to see available kits.
+KIT_PAID: You have paid (<color=yellow>{0}</color><color=yellow>{1}</color>) for using this kit.
+KIT_PROPERTY_UPDATED: Property '<color=yellow>{0}</color>' for kit '<color=yellow>{1}</color>' has been updated to '<color=yellow>{2}</color>'.
+KIT_PROPERTY_UNKNOWN: 'Unknown property ''<color=yellow>{0}</color>''. Available properties: cooldown, cost, resetcooldownwhendie.'
+HOME_TELEPORTED: You have been teleported to your home!
+HOME_NOT_FOUND: You don't have a home set. Use <color=cyan>/sethome</color> to set your home.
+HOME_SET: Your home has been set!
+HOME_DELETED: Your home has been deleted.
+HOME_DELAY: Teleporting to home in <color=yellow>{0}</color> seconds...
+HOME_CANCELLED_MOVE: Teleportation cancelled due to movement.
+HOME_ALREADY_SET: You already have a home set. Use <color=cyan>/delhome</color> to remove it first.
+LIMB_SKULL: skull
+LIMB_LEFT_HAND: left hand
+LIMB_RIGHT_HAND: right hand
+LIMB_LEFT_ARM: left arm
+LIMB_RIGHT_ARM: right arm
+LIMB_LEFT_FOOT: left foot
+LIMB_RIGHT_FOOT: right foot
+LIMB_LEFT_LEG: left leg
+LIMB_RIGHT_LEG: right leg
+LIMB_SPINE: spine
+LIMB_LEFT_BACK: left back
+LIMB_RIGHT_BACK: right back
+LIMB_LEFT_FRONT: left front
+LIMB_RIGHT_FRONT: right front
+MAX_SKILLS: All of your skills were upgraded to the max level.
+MAX_SKILLS_TARGET: All skills of '<color=yellow>{0}</color>' were upgraded to the max level.
+MAX_SKILLS_ALL: All skills of everyone were upgraded to the max level.
+MAX_SKILLS_PERSISTENT_ENABLED: All of your skills were upgraded to the max level and will persist after death.
+MINUTE: minute
+MINUTES: minutes
+MUST_POSITIVE: The value must be positive.
+NEGATIVE_OR_LARGE: The value is negative or too large!
+NO_LONGER_ONLINE: This player is no longer online.
+NO_OBJECT: No object was found in your line of sight.
+NO_PLAYERS_FOR_KICK: There are no players to kick!
+NO_PLAYERS_FOR_TELEPORT: There are no players to teleport!
+NOBODY_TO_REPLY: There is nobody to reply to.
+NONE_FOR_REPLY: There is no one to reply to!
+NOT_DIED_YET: You have not died yet.
+NOT_FROZEN: This player is not frozen.
+NOT_IN_VEHICLE: You aren't in a vehicle.
+NUMBER_BETWEEN: The given number must be between <color=yellow>{0}</color> and <color=yellow>{1}</color>
+ONLINE_PLAYERS: <color=yellow>{0}</color>/<color=yellow>{1}</color> players online.
+ONLY_NUMBERS: Use only numbers.
+PERSPECTIVE_FIRST: <color=green>Success</color>fully changed perspective to first-person.
+PERSPECTIVE_THIRD: <color=green>Success</color>fully changed perspective to third-person.
+PING: 'Your ping: <color=yellow>{0}</color>'
+PING_OTHER: 'Ping of <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+PLAYER_CANNOT_EXECUTE: This command can't be executed in game.
+PLAYER_EXITED: <color=yellow>{0}</color> has left the game.
+PLAYER_EXITEDICON: https:/<color=cyan>/avatars</color>.githubusercontent.com<color=cyan>/u</color><color=cyan>/16111599</color>?s=200&v=4.png
+PLAYER_JOINED: <color=yellow>{0}</color> has joined the game.
+PLAYER_JOINEDICON: https:/<color=cyan>/avatars</color>.githubusercontent.com<color=cyan>/u</color><color=cyan>/16111599</color>?s=200&v=4.png
+PLAYER_NOT_FOUND: Player '<color=yellow>{0}</color>' not found!
+PLAYER_RESET: Player has been reset.
+PLAYER_RESET_KICK: You have been reset.
+POLL_ALREADY_VOTED: You have already voted in this poll.
+POLL_INFO: 'Info for the ''<color=yellow>{0}</color>'' poll: Name: <color=yellow>{0}</color>, Description: <color=yellow>{1}</color>, YES: <color=yellow>{2}</color>, NO: <color=yellow>{3}</color>, Duration: <color=yellow>{4}</color>'
+POLL_LIST: 'Running polls:'
+POLL_LIST_ITEM: '  Name: <color=yellow>{0}</color>, Description: <color=yellow>{1}</color>'
+POLL_LIST_ENTRY: '  Name: <color=yellow>{0}</color>, YES: <color=yellow>{2}</color>, NO: <color=yellow>{3}</color>'
+POLL_NAME_IN_USE: A poll with this name already exists.
+POLL_NONE: There are no polls running.
+POLL_NOT_EXIST: A poll with this name does not exist.
+POLL_RUNNING: The '<color=yellow>{0}</color>' poll is running, use <color=cyan>/vote</color> yes|no to vote.
+POLL_STARTED: 'A poll ''<color=yellow>{0}</color>'' has been created, use <color=cyan>/vote</color> yes|no to vote: <color=yellow>{1}</color> (Duration: <color=yellow>{2}</color>s)'
+POLL_STOPPED: 'The poll ''<color=yellow>{0}</color>'' has ended. YES: <color=yellow>{1}</color>, NO: <color=yellow>{2}</color>'
+POLL_VOTED_NO: You voted NO in the '<color=yellow>{0}</color>' poll.
+POLL_VOTED_YES: You voted YES in the '<color=yellow>{0}</color>' poll.
+POLL_VOTED: You voted <color=yellow>{1}</color> in the '<color=yellow>{0}</color>' poll.
+POLL_VOTE_FAILED: <color=red>Failed</color> to vote in the '<color=yellow>{0}</color>' poll.
+POLL_UNKNOWN_COMMAND: 'Unknown poll sub-command: <color=yellow>{0}</color>'
+POLL_HELP: 'Poll Commands: <color=cyan>/poll</color> start, <color=cyan>/poll</color> stop, <color=cyan>/poll</color> vote, <color=cyan>/poll</color> list, <color=cyan>/poll</color> info'
+POLL_START_USAGE: 'Usage: <color=cyan>/poll</color> start <name> <duration> <description>'
+POLL_STOP_USAGE: 'Usage: <color=cyan>/poll</color> stop <name>'
+POLL_VOTE_USAGE: 'Usage: <color=cyan>/poll</color> vote <name> <yes|no>'
+POLL_INFO_USAGE: 'Usage: <color=cyan>/poll</color> info <name>'
+POLL_INVALID_DURATION: Invalid duration. Please enter a number.
+POLL_INVALID_VOTE: Invalid vote. Use 'yes' or 'no'.
+POLL_ALREADY_EXISTS: A poll with the name '<color=yellow>{0}</color>' already exists.
+POLL_NOT_FOUND: A poll with the name '<color=yellow>{0}</color>' was not found.
+POLL_NO_ACTIVE_POLLS: There are no active polls.
+POLL_ACTIVE_POLLS_HEADER: 'Active Polls:'
+POLL_RUNNING_MESSAGE: 'Poll ''<color=yellow>{0}</color>'' is running: <color=yellow>{1}</color> (YES: <color=yellow>{2}</color>, NO: <color=yellow>{3}</color>)'
+POSITION: 'Your position: (x: {0:0.00}, y: {1:0.00}, z: {2:0.00})'
+POSITION_OTHER: 'Position of <color=yellow>{0}</color>: (x: {1:0.00}, y: {2:0.00}, z: {3:0.00})'
+PVP_DISABLED: Pvp <color=red>disabled</color>!
+PVP_ENABLED: Pvp <color=green>enabled</color>!
+SPY_MODE_ON: Spy mode <color=green>enabled</color>.
+SPY_MODE_OFF: Spy mode <color=red>disabled</color>.
+RECEIVED_ITEM: You received <color=yellow>{0}</color>x <color=yellow>{1}</color> (<color=yellow>{2}</color>)
+RECEIVED_VEHICLE: You received a <color=yellow>{0}</color> (<color=yellow>{1}</color>)
+RESPAWNED_ANIMALS: <color=green>Success</color>fully respawned <color=yellow>{0}</color> animals!
+RESPAWNED_ITEMS: <color=green>Success</color>fully respawned <color=yellow>{0}</color> items!
+RESPAWNED_VEHICLES: <color=green>Success</color>fully respawned <color=yellow>{0}</color> vehicles!
+RESPAWNED_ZOMBIES: <color=green>Success</color>fully respawned <color=yellow>{0}</color> zombies!
+RETURNED: You have returned to the location of your death.
+SALVAGE_TIME_CHANGED: Your salvage time has changed to <color=yellow>{0}</color>!
+SECOND: second
+SECONDS: seconds
+CLEAR_CONFIRM: Found <color=yellow>{0}</color> objects. Use <color=cyan>/clear</color> confirm to confirm or <color=cyan>/clear</color> abort to cancel.
+CLEAR_ABORTED: Clear aborted.
+CLEAR_NOTHING: Nothing to confirm or abort.
+TPHERE_SUCCESS: Player <color=yellow>{0}</color> has been teleported to you.
+KEEP_INVENTORY_TOGGLED: 'Keep inventory mode: <color=yellow>{0}</color>'
+KEEP_INVENTORY_TOGGLED_OTHER: 'Keep inventory mode for <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+SWITCHPOSITION_SUCCESS: You have swapped positions with <color=yellow>{0}</color>.
+SPAWN_PROTECTION: Spawn Protection
+SPAWN_PROTECTION_STARTED: Spawn protection active for <color=yellow>{0}</color> seconds.
+SPAWN_PROTECTION_ENDED: Spawn protection ended.
+SKILL_SET: The level of your skill '<color=yellow>{0}</color>' was set to <color=yellow>{1}</color>
+SKILL_SET_ALL: The level of '<color=yellow>{0}</color>' skill of everyone was set to <color=yellow>{1}</color>.
+SKILL_SET_PLAYER: The level of '<color=yellow>{0}</color>' skill of '<color=yellow>{1}</color>' was set to <color=yellow>{2}</color>.
+SPAWNED_ITEM: You spawned (<color=yellow>{0}</color>x) <color=yellow>{1}</color>!
+SPAWNED_ITEM_AT: 'You spawned (<color=yellow>{0}</color>x) <color=yellow>{1}</color> at (x: {2:0.00}, y: {3:0.00}, z: {4:0.00})!'
+SPAWNED_VEHICLE_AT_PLAYER: You spawned a vehicle at <color=yellow>{0}</color>'s position.
+SPAWNED_VEHICLE_AT_POSITION: 'You spawned a vehicle at (x: {0:0.00}, y: {1:0.00}, z: {2:0.00}).'
+SPEED_CHANGED: Your movement speed has changed to <color=yellow>{0}</color>!
+SPEED_CHANGED_OTHER: You have changed <color=yellow>{0}</color>'s movement speed to <color=yellow>{1}</color>!
+VANISH_ENABLED: <color=green>Vanish</color> mode <color=green>enabled</color>!
+VANISH_ENABLED_OTHER: <color=green>Vanish</color> mode <color=green>enabled</color> for <color=yellow>{0}</color>!
+VANISH_DISABLED: <color=green>Vanish</color> mode <color=red>disabled</color>!
+VANISH_DISABLED_OTHER: <color=green>Vanish</color> mode <color=red>disabled</color> for <color=yellow>{0}</color>!
+GOD_ENABLED: <color=green>God mode</color> <color=green>enabled</color>!
+GOD_ENABLED_OTHER: <color=green>God mode</color> <color=green>enabled</color> for <color=yellow>{0}</color>!
+GOD_DISABLED: <color=green>God mode</color> <color=red>disabled</color>!
+GOD_DISABLED_OTHER: <color=green>God mode</color> <color=red>disabled</color> for <color=yellow>{0}</color>!
+SPAWNED_ITEM_OTHER: You spawned (<color=yellow>{0}</color>x) <color=yellow>{1}</color> for <color=yellow>{2}</color>!
+ALL_REPAIRED_OTHER: All items of <color=yellow>{0}</color> have been repaired.
+SPAWN_SUCCESS: You have been teleported to the spawn point.
+HEAL_SUCCESS: You have been healed!
+HEAL_SUCCESS_OTHER: You have healed <color=yellow>{0}</color>!
+SYSTEM_TIME: 'System time: <color=yellow>{0}</color>'
+STORAGE_OPEN: Storage opened.
+STORAGE_INVALID: The object that you are looking at is not a storage unit.!
+STRUCTURE_REMOVED: Structure removed <color=green>success</color>fully.
+SUDO_EXECUTED: <color=yellow>{0}</color> ran the command '<color=yellow>{1}</color>'.
+TELEPORT_CANCELLED_MOVED: Teleport cancelled because you moved.
+TELEPORT_DELAY: You will be teleported in <color=yellow>{0}</color>.
+TELEPORTED: You were teleported to '<color=yellow>{0}</color>'.
+TELEPORTED_TO_LOCATION: You were teleported to '<color=yellow>{0}</color>'.
+FEATURE_DISABLED: This feature is currently <color=red>disabled</color> in the configuration.
+TELEPORTED_OTHER_TO_LOCATION: You have teleported '<color=yellow>{0}</color>' to '<color=yellow>{1}</color>'.
+WARP_ADDED: Warp '<color=yellow>{0}</color>' has been added.
+WARP_ALREADY_EXISTS: Warp '<color=yellow>{0}</color>' already exists.
+WARP_DELETED: Warp '<color=yellow>{0}</color>' has been deleted.
+WARP_NOT_FOUND: Warp '<color=yellow>{0}</color>' not found.
+WARP_LIST_TITLE: 'List of warps:'
+WARP_LIST_ENTRY: '- <color=yellow>{0}</color>'
+WARP_NO_WARPS: No warps available.
+WARP_TELEPORTED: You have been teleported to warp '<color=yellow>{0}</color>'.
+WARP_COORDINATES_ERROR: <color=red>Failed</color> to get coordinates for warp '<color=yellow>{0}</color>'.
+MORE_NO_LAST_ITEM: You haven't used /i command yet.
+GOTOBED_NOT_FOUND: No bed found!
+GOTOBED_SUCCESS: Teleported to your bed.
+GOTOBED_MULTIPLE: 'You have multiple beds: <color=yellow>{0}</color>. Use <color=cyan>/bed</color> <number> to teleport to a specific one.'
+GOTOBED_INVALID_INDEX: Invalid bed index.
+COMPASS_TARGET: Your compass is now pointing to <color=yellow>{0}</color>.
+BROADCAST_FORMAT: '[Broadcast] <color=yellow>{0}</color>'
+TELEPORT_TO_LOCATION: Teleported to <color=yellow>{0}</color>.
+WARP_TELEPORT_ERROR: Error during teleportation to warp '<color=yellow>{0}</color>'.
+WARP_USAGE_ADD: 'Usage: <color=cyan>/addwarp</color> <name>'
+WARP_USAGE_DEL: 'Usage: <color=cyan>/delwarp</color> <name>'
+WARP_USAGE_WARP: 'Usage: <color=cyan>/warp</color> <name>'
+MSG_USAGE: 'Usage: <color=cyan>/msg</color> <player> <message>'
+REPLY_USAGE: 'Usage: <color=cyan>/reply</color> <message>'
+TPA_USAGE: 'Usage: <color=cyan>/tpa</color> <player | accept | deny | cancel>'
+TPA_NONE: You don't have any pending TPA requests.
+TPA_ACCEPTED_SENDER: You accepted the TPA request from <color=yellow>{0}</color>.
+TPA_ACCEPTED: <color=yellow>{0}</color> accepted your TPA request.
+TPA_DENIED_SENDER: You denied the TPA request from <color=yellow>{0}</color>.
+TPA_DENIED: <color=yellow>{0}</color> denied your TPA request.
+TPA_CANCELLED: You cancelled your TPA request.
+TPA_SENT: TPA request sent to <color=yellow>{0}</color>.
+TPA_RECEIVED: <color=yellow>{0}</color> wants to teleport to you. Type <color=cyan>/tpa</color> accept to accept.
+TPA_EXPIRED: TPA request to <color=yellow>{0}</color> has expired.
+TPA_EXPIRED_RECEIVER: TPA request from <color=yellow>{0}</color> has expired.
+PING_SELF: 'Your ping: <color=yellow>{0}</color>'
+PING_UNKNOWN: 'Your ping: unknown'
+VEHICLE_REPAIRED: <color=green>Success</color>fully repaired your vehicle!
+VEHICLE_REPAIRED_ALL: <color=green>Success</color>fully repaired <color=yellow>{0}</color> vehicles!
+VEHICLE_REFUELED: <color=green>Success</color>fully refueled your vehicle!
+VEHICLE_REFUELED_ALL: <color=green>Success</color>fully refueled <color=yellow>{0}</color> vehicles!
+TELEPORT_ALL_NO_PLAYERS: No other players online to teleport!
+TELEPORTED_TO_PLAYER: You were teleported to '<color=yellow>{0}</color>'.
+TELEPORT_ALL_SUCCESS: Teleported <color=yellow>{0}</color> players to you.
+TELEPORTED_OTHER_TO_PLAYER: You have teleported '<color=yellow>{0}</color>' to '<color=yellow>{1}</color>'.
+TELEPORTED_TO_COORDS: 'You were teleported to (x: {0:0.00}, y: {1:0.00}, z: {2:0.00}).'
+TELEPORTED_OTHER_TO_COORDS: 'You have teleported ''<color=yellow>{0}</color>'' to (x: {1:0.00}, y: {2:0.00}, z: {3:0.00}).'
+TELEPORTED_ALL_COORDS: 'Teleported all players to (x: {0:0.00}, y: {1:0.00}, z: {2:0.00})!'
+TELEPORTED_ALL_PLAYER: Teleported all players to <color=yellow>{0}</color>!
+TELEPORTED_ALL_YOU: Teleported all players to you!
+TELEPORTED_BED: You were teleported to your bed.
+TPA_CANCELLED_MOVE_TARGET: Teleportation of <color=yellow>{0}</color> cancelled due to their movement.
+TPA_CANNOT_TELEPORT: Cannot teleport '<color=yellow>{0}</color>' because he is in a vehicle.
+TPA_WHITELIST_NONE: The player is not on the whitelist.
+TPA_WHITELIST_ADDED: The player has been added to the whitelist.
+TPA_WHITELIST_REMOVED: The player has been removed from the whitelist.
+TPA_WHITELIST_ALREADY: The player is already on your whitelist.
+PrivateMessage:
+  PlayerNotFound: Player '<color=yellow>{0}</color>' not found!
+  FormatTo: '[To <color=yellow>{0}</color>]: <color=yellow>{1}</color>'
+  FormatFrom: '[From <color=yellow>{0}</color>]: <color=yellow>{1}</color>'
+  FormatSpy: '[Spy] [<color=yellow>{0}</color> -> <color=yellow>{1}</color>]: <color=yellow>{2}</color>'
+  NoOneToReply: There is no one to reply to!
+  PlayerOffline: The player you are trying to reply to is offline.
+CommandDisabled: This command is <color=red>disabled</color> by the server administrator.
+TPA_SENT_SENDER: You sent a tpa request to <color=yellow>{0}</color>, use '<color=cyan>/tpa</color> cancel' to cancel.
+TPA_SUCCESS: You have been teleported!
+TPA_YOURSELF: You cannot send a tpa request to yourself.
+TPA_ALREADY_SENT: You already sent a tpa request to <color=yellow>{0}</color>!
+UNFROZEN_ALL: You unfroze all players!
+UNFROZEN_PLAYER: You were unfrozen by <color=yellow>{0}</color>!
+UNFROZEN_TARGET: You have been unfrozen!
+UNFROZEN_SENDER: Player <color=yellow>{0}</color> has been unfrozen!
+USE_COOLDOWN: Wait <color=yellow>{0}</color> seconds to use it again.
+uessentials_command_disabled: Command "<color=yellow>{0}</color>" is <color=red>disabled</color>.
+uessentials_command_overridden: Command "<color=yellow>{0}</color>" is overridden by uEssentials.
+VEHICLE_REMOVED: Vehicle destroyed <color=green>success</color>fully.
+VEHICLE_UNLOCK: Vehicle unlocked.
+VEHICLE_ALREADY_LOCKED: Vehicle locked already.
+VEHICLE_LOCK: Vehicle locked.
+VEHICLE_NOT_LOCKED: Vehicle not locked.
+WARP_COOLDOWN: You will be teleported in <color=yellow>{0}</color> seconds.
+CHECKOWNER_SUCCESS: 'Owner of this <color=yellow>{1}</color>: <color=yellow>{0}</color>'
+CHECKOWNER_NO_OWNER: This <color=yellow>{0}</color> has no owner.
+CHECKOWNER_LOOKING_NONE: You are not looking at any object.
+REQUESTURL_SENT: 'Sent URL request to <color=yellow>{0}</color>: <color=yellow>{1}</color>'
+WARP_DEAD: You cannot warp while dead.
+ITEM_SPAWN_LIMIT_EXCEEDED: You cannot spawn more than {0} items at once.
+VEHICLE_LIMIT_EXCEEDED: You have reached the limit of {0} personal vehicles. Destroy one to spawn a new one.

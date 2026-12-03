@@ -1,0 +1,3 @@
+uieffect:success: "Successfully spawned effect {Id} at {X}, {Y}"
+uieffect:not_found: "Effect with ID {Id} not found!"
+uieffect:invalid_number: "Invalid coordinates! Use numbers."

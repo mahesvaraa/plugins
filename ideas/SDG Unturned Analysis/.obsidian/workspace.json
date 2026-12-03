@@ -1,0 +1,287 @@
+{
+  "main": {
+    "id": "2df27f4c431b75b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "cf6ccf813f9609fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "059ce1d3a47213bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/danil/Documents/antigravity/git/CLAUDE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CLAUDE"
+            }
+          },
+          {
+            "id": "8ea4fddedf9f4e2f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/danil/Documents/antigravity/game/Natural 20 дизайн-документ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Natural 20 дизайн-документ"
+            }
+          },
+          {
+            "id": "5e5e76a280f4d6ff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/danil/Documents/antigravity/game/Технический план реализации Natural 20 (Love2D).md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Технический план реализации Natural 20 (Love2D)"
+            }
+          },
+          {
+            "id": "102dda1d9969b667",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/danil/Documents/antigravity/game/Технический план реализации Natural 20 (Love2D).md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Технический план реализации Natural 20 (Love2D)"
+            }
+          },
+          {
+            "id": "e6f9ec6127f1f350",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/danil/Documents/antigravity/game/Технический план реализации Natural 20 (Love2D).md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Технический план реализации Natural 20 (Love2D)"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "70d7375036222c62",
+    "type": "split",
+    "children": [
+      {
+        "id": "e9e53288c9646204",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "46967903a46ec604",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "e59b20ab12ae2890",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "3291053476ac7092",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "af3600423aa7d9e1",
+    "type": "split",
+    "children": [
+      {
+        "id": "e30e9118dcf25fee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a21b60af3f446e7a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Без названия.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "26c59af1b8e2b077",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Без названия.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "1e0907927ab8d5f3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "6de854f481da8456",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "1348e350d599aa8a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Без названия.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "e6f9ec6127f1f350",
+  "lastOpenFiles": [
+    "file:C:/Users/danil/Documents/antigravity/game/Natural 20 дизайн-документ.md",
+    "file:C:/Users/danil/Documents/antigravity/git/CLAUDE.md",
+    "file:C:/Users/danil/Downloads/Natural 20 дизайн-документ.md",
+    "file:C:/Users/danil/AppData/Local/Temp/4305759c-8be7-442a-8faa-d1239e68be23_CURSED_PAWN_Documentation.zip.e23/CURSED_PAWN_Documentation/README.md",
+    "file:C:/Users/danil/AppData/Local/Temp/1e7c7161-d695-4d17-8e7b-c6c9dea7d1df_CURSED_PAWN_Documentation.zip.1df/CURSED_PAWN_Documentation/12_DECISIONS_AND_OPEN_QUESTIONS.md",
+    "file:C:/Users/danil/AppData/Local/Temp/a7c08161-1702-4aeb-b345-5e1a08724701_CURSED_PAWN_Documentation.zip.701/CURSED_PAWN_Documentation/11_MVP_AND_ROADMAP.md",
+    "file:C:/Users/danil/AppData/Local/Temp/fdbc6c28-5f33-4a3b-8fd3-1cca1d82010c_CURSED_PAWN_Documentation.zip.10c/CURSED_PAWN_Documentation/10_TECHNICAL_DESIGN.md",
+    "file:C:/Users/danil/AppData/Local/Temp/ba7d5553-225c-4380-8368-7163f63ca7f0_CURSED_PAWN_Documentation.zip.7f0/CURSED_PAWN_Documentation/09_EVENTS_AND_CONTENT.md",
+    "file:C:/Users/danil/AppData/Local/Temp/85ef320f-105e-436b-ba61-9680472be393_CURSED_PAWN_Documentation.zip.393/CURSED_PAWN_Documentation/08_ECONOMY_AND_PROGRESSION.md",
+    "file:C:/Users/danil/AppData/Local/Temp/7adf5ff6-84db-4187-ac1c-8fb33328fa45_CURSED_PAWN_Documentation.zip.a45/CURSED_PAWN_Documentation/07_CRAFTING_AND_RECIPES.md",
+    "file:C:/Users/danil/AppData/Local/Temp/634753c9-4164-4223-9957-f75320c267b1_CURSED_PAWN_Documentation.zip.7b1/CURSED_PAWN_Documentation/06_CURSES_AND_DANGER.md",
+    "file:C:/Users/danil/AppData/Local/Temp/cb3fc3bc-3f6e-4a8f-8255-db6a1c66c41b_CURSED_PAWN_Documentation.zip.41b/CURSED_PAWN_Documentation/05_CUSTOMERS_AND_TRADING.md",
+    "file:C:/Users/danil/AppData/Local/Temp/93ba4f20-718c-4716-a0c3-7cea10f1025e_CURSED_PAWN_Documentation.zip.25e/CURSED_PAWN_Documentation/04_SHOP_AND_INVENTORY.md",
+    "file:C:/Users/danil/AppData/Local/Temp/54828774-1631-4b08-b9e5-f9ca16f40480_CURSED_PAWN_Documentation.zip.480/CURSED_PAWN_Documentation/03_ITEMS_AND_EFFECTS.md",
+    "file:C:/Users/danil/AppData/Local/Temp/9791027e-c569-4737-bb26-56d33b28f1fe_CURSED_PAWN_Documentation.zip.1fe/CURSED_PAWN_Documentation/02_CORE_LOOP_AND_DAY_CYCLE.md",
+    "file:C:/Users/danil/AppData/Local/Temp/7674cbb9-48b4-4f44-bf24-57bb8c573cd6_CURSED_PAWN_Documentation.zip.cd6/CURSED_PAWN_Documentation/01_GAME_OVERVIEW.md",
+    "Shared/GameObjectPool.md",
+    "file:C:/Users/danil/Documents/antigravity/git/docs/UPDATER.md",
+    "Без названия.md",
+    "Server/InteractableTrapTrigger.md",
+    "Server/InteractableTrapDamageTires.md",
+    "Server/InteractableTrap.md",
+    "Server/InteractableTank_NetMethods.md",
+    "Server/InteractableTank.md",
+    "Server/InteractableStorage_NetMethods.md",
+    "Server/InteractableStorage.md",
+    "Editor_Menu",
+    "Client",
+    "Shared",
+    "Server",
+    "11_Commands_Console",
+    "04_Vehicles",
+    "15_Editor",
+    "14_UI_Sleek_Glazier_Menu",
+    "05_Barricades_Structures_Housing",
+    "08_Assets_Bundles"
+  ]
+}

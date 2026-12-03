@@ -1,0 +1,13 @@
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.AssemblyInfoInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.AssemblyInfo.cs
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\bin\Debug\netstandard2.1\WoundedState.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\bin\Debug\netstandard2.1\WoundedState.dll
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\bin\Debug\netstandard2.1\WoundedState.pdb
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.dll
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\WoundedState.pdb
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\bin\Debug\netstandard2.1\ru\WoundedState.resources.dll
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\ru\WoundedState.resources.cs
+C:\Users\danil\Documents\unturned\WindSurf\WoundedState\obj\Debug\netstandard2.1\ru\WoundedState.resources.dll

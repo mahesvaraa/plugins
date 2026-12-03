@@ -1,0 +1,8 @@
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\obj\Debug\netstandard2.1\SkinChanger.csproj.AssemblyReference.cache
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\obj\Debug\netstandard2.1\SkinChanger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\obj\Debug\netstandard2.1\SkinChanger.csproj.CoreCompileInputs.cache
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\bin\Debug\netstandard2.1\SkinChanger.deps.json
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\bin\Debug\netstandard2.1\SkinChanger.dll
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\bin\Debug\netstandard2.1\SkinChanger.pdb
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\obj\Debug\netstandard2.1\SkinChanger.dll
+C:\Users\danil\Documents\unturned\WindSurf\SkinChanger\obj\Debug\netstandard2.1\SkinChanger.pdb

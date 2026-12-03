@@ -1,0 +1,7 @@
+# AdvancedAIBots Translations
+COMMAND_SPAWN_USAGE: "Использование: /zombiebot spawn <id_профиля>"
+COMMAND_REMOVE_USAGE: "Использование: /zombiebot remove"
+COMMAND_RELOAD_SUCCESS: "Конфигурация плагина AdvancedAIBots перезагружена."
+BOT_SPAWNED: "Бот-зомби заспавнен: {0}"
+BOTS_REMOVED: "Все боты-зомби удалены."
+PROFILE_NOT_FOUND: "Профиль бота '{0}' не найден в конфигурации."

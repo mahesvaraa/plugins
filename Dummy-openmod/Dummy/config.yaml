@@ -1,0 +1,77 @@
+﻿options:
+  # Max dummies can be spawned at the same time
+  amountDummies: 5
+  # On spawning, a dummy will be an admin
+  isAdmin: false 
+  # Enabling this a dummy can execute commands without admin or permission.
+  canExecuteCommands: true 
+  # [WARNING] Disabling this option can break plugin but if your host-server is slow then disable (takes about ~2-5% of CPU each a dummy)
+  disableSimulations: false 
+
+# Configuration for events (helpful for developers)
+# With those events, you can check if a dummy can enter to the server (like a real player)
+events:
+  # Enabling this dummy can be damaged.
+  allowDamage: true 
+  # Before entering the server will be called an event Provider.onCheckValidWithExplanation
+  callOnCheckValidWithExplanation: true 
+  # Before entering the server will be called an event Provider.onCheckBanStatusWithHWID
+  callOnCheckBanStatusWithHWID: true 
+  
+connection:
+  # On a new connection, a dummy will create the ip and port.
+  # If it set to false then it's will use ip / port from the default section
+  randomIp: true
+  randomPort: true
+
+# Just for fun :D
+fun:
+  # Dummy will be always rotating (each 1ms rotate X°)
+  alwaysRotate: true
+  # The X deg.
+  rotateYaw: 10
+
+# On spawning dummy (/dummy spawn) it will use default configuration
+default:
+  isPro: true
+  characterId: 0
+  playerName: dummy
+  characterName: dummy
+  nickName: dummy
+  ip: 192.168.0.1
+  port: 25565
+  hwid: 13FA0C5BD7554B2CBDB2AEAC8D9B06B8
+  steamGroupId: 0
+  skinColor: "#94764B"
+  beardId: 5
+  beardColor: "#FFFFFF"
+  hairId: 9
+  hairColor: "#FFFFFF"
+  faceId: 31
+  markerColor: "Orange"
+  isLeftHanded: false
+  # ID can be get in the EconInfo.json in the U3DS or Unturned root folder.
+  # (item_id)
+  skins:
+    shirt: 553
+    pants: 902
+    hat: 555
+    backpack: 895
+    vest: 898
+    mask: 737
+    glasses: 491
+  # Available skillsets:
+  # NONE, FIRE, POLICE, ARMY, FARM, FISH, CAMP, WORK, CHEF, THIEF, MEDIC
+  playerSkillset: POLICE
+  language: English
+  lobbyId: 0
+
+logs:
+  # Log in the chat when dummy received a message from someone
+  enableChatReceiveLog: true
+  # Log in the chat when dummy takes damage
+  enableDamageLog: true
+  # Log in the chat when dummy died
+  enableDeathLog: true
+  # Log in console when dummy spawns
+  enableJoinLeaveLog: false
